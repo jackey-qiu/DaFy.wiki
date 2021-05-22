@@ -123,7 +123,7 @@ To set up a model, you need a data file of specific format (refer to Data format
 # Introduction of differential evolution
 
 ![DE](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/DE.png)
-Differential evolution mechanism
+Fig.7 Differential evolution mechanism
 
 The optimization algorithm used in SuPerRod is differential evolution, which is a method that optimizes a problem by iteratively trying to improve a candidate solution according to a given measure of quality. In this process, new generation with better fitting quality will be generated from the parent generation. Refer to Fig.7 for the workflow of differential evolution. Some basic concepts are listed here.
 * 	Each generation is a container of vector, and each vector is a set of fit parameter values. Each vector corresponds to a FOM value, which determines the fitting quality. The population size is arbitrarily set. 
