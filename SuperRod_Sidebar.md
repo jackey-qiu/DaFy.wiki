@@ -1,2 +1,2 @@
-# SuPerRod Tutoril
-# * [superrod](https://github.com/jackey-qiu/DaFy/wiki/SuPerRod)
+# SuPerRod Tutorial
+ * [superrod](https://github.com/jackey-qiu/DaFy/wiki/SuPerRod)
