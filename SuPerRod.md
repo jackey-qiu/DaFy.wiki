@@ -13,18 +13,18 @@ SuPerRod targets users, who are working on a complicated fitting problem, which 
 # Installation/setup guide
 Install Python 3 (at least>3.5, 3.7 is the best) first.
 Install following Python Site-packages:
-	PyQt5: GUI package
-pyqtgraph: GUI package for graphing
-qdarkstyle: GUI decoration tool
-pyopengl:3D molecular rendering engine
-numba: performance boost
-	numpy
-	matplotlib
-	scipy
-	pandas
-	nexusformat
-      PyMca5(warning: Seems it is incompatible with Python 3.8)
-      wxPython (required due to some legacy import statements in GenX modules)
+1. PyQt5: GUI package
+2. pyqtgraph: GUI package for graphing
+3. qdarkstyle: GUI decoration tool
+4. pyopengl:3D molecular rendering engine
+5. numba: performance boost
+6. numpy
+7. matplotlib
+8. scipy
+9. pandas
+10. nexusformat
+11. PyMca5(warning: Seems it is incompatible with Python 3.8)
+12. wxPython (required due to some legacy import statements in GenX modules)
 This is an incomplete list of dependent Python packages. If some required package is missing, you should just install it as well.
     
 I didn’t check the compatibility of these packages of different versions, but it should be safer to install the newest version to avoid compatibility issue. One combination that is working on win32 system may fail on Linux system. You need to try this out by yourself.
@@ -47,10 +47,10 @@ The main GUI frame (Fig.2) consist of three tab-widget frames, including Datafra
     To follow up, functions of widgets on each frame will be illustrated in detail.  
 ### Data Frame
 Dataframe contains one tabWidget, which consist of a Navigator widget, Data widget,  a Viewer widget, a Solver widget, a Grid widget, a Note widget and an Error widget. 
-* •	Navigator widget: a container, where you can load all model (*.rod) files in a folder. Double click of the model will launch this model file. If you want to push them to a queue, then click ‘Hook to queue’, which is a ‘must do’ step to start a batch run. If you want to remove these models from queue, then click ‘purge from queue’.
-* •	Data widget: a table widget of 5 columns, most are self-explainable. DataID assigns the id of each dataset taking the naming rule of form “Data-HKL”.  fmt column by default are occupied by string of “sym:6bw;l:3r”, which can be changed according to the plotting style you want. The first part of the string before “;” specifies the symbol size (6 here) and symbol filled color (“w”) and symbol edge color (“b”). The second part of the string specify the line color (‘r’) and line width (3) for simulated profiles. Change these string tags accordingly. Acceptable color tags are: “r”, “b”, “k”, “w”, “y”, “m”, “g”.
-* •	View widget: a table widget to show the selected dataset, including 8 columns. X column is L column for CTR data, but it can represent other physical variables for other data type. Y column is the intensity column for CTR data. Error column displays the error values. dL and BL column are used for calculating Robinson’s roughness factor. BL is the first Bragg peak L values in a rod, while dL is the L spacing between two adjacent Bragg peaks in a rod. The last column is mask column, which takes bool values (True, or False). A mask value of True means the associated data point will be displayed and used for fitting, while a data point with a False mask value will be masked out for plotting and fitting. But note that masking a data point will not delete the data point.
-* •	Solver widget: this is a parameter tree widget to specify the intrinsic parameters for performing differential evolution fitting. Refer to last part of this section to learn of the meaning of k_r, k_m, and methods. 
+* 	Navigator widget: a container, where you can load all model (*.rod) files in a folder. Double click of the model will launch this model file. If you want to push them to a queue, then click ‘Hook to queue’, which is a ‘must do’ step to start a batch run. If you want to remove these models from queue, then click ‘purge from queue’.
+* 	Data widget: a table widget of 5 columns, most are self-explainable. DataID assigns the id of each dataset taking the naming rule of form “Data-HKL”.  fmt column by default are occupied by string of “sym:6bw;l:3r”, which can be changed according to the plotting style you want. The first part of the string before “;” specifies the symbol size (6 here) and symbol filled color (“w”) and symbol edge color (“b”). The second part of the string specify the line color (‘r’) and line width (3) for simulated profiles. Change these string tags accordingly. Acceptable color tags are: “r”, “b”, “k”, “w”, “y”, “m”, “g”.
+* 	View widget: a table widget to show the selected dataset, including 8 columns. X column is L column for CTR data, but it can represent other physical variables for other data type. Y column is the intensity column for CTR data. Error column displays the error values. dL and BL column are used for calculating Robinson’s roughness factor. BL is the first Bragg peak L values in a rod, while dL is the L spacing between two adjacent Bragg peaks in a rod. The last column is mask column, which takes bool values (True, or False). A mask value of True means the associated data point will be displayed and used for fitting, while a data point with a False mask value will be masked out for plotting and fitting. But note that masking a data point will not delete the data point.
+* 	Solver widget: this is a parameter tree widget to specify the intrinsic parameters for performing differential evolution fitting. Refer to last part of this section to learn of the meaning of k_r, k_m, and methods. 
     * o	Figure of merit function is the cost function you use for model optimization. To fit CTR data, we most likely want to use chi2bar cost function. It is also common to use diff and log cost functions for problems of general purpose. Refer the DaFy/util/fom_funcs.py to learn more details about the definition of different cost functions. 
     * o	Error bar level (>1) is used to estimate the error bars for fit parameters. 
     * o	“Auto save, interval” define the frequency of saving model during model run. 
@@ -62,7 +62,71 @@ Dataframe contains one tabWidget, which consist of a Navigator widget, Data widg
 * 	Grid widget: this is a table widget of 7 columns, where you define all fit parameters in terms of set function names, boundaries, fit or freeze check. In the parameter column, we provide the set function names (looks like setParameter1, note you should capitalize the parameter name) for all fit parameters. For example, a function name of rgh.SetA1 will mean a parameter instance rgh containing an attribute A1 to be set by function rgh.SetA1. Therefore, remember the first column is not the name of a fit parameter but the name of the associated set function for setting the value of the associated parameter. In value column, the current best fit parameter values will be displayed in this column. When setting your model, ensure that the value of a parameter should be within the boundary you set for the parameter. The 6th column is the error column, which will be filled after the model run is finished. You can push the button (a cross-like push button found on the tool bar) to calculate the error values. The last column is the linked functions, which are left empty by default. These linked functions will be executed the same time as the associated set functions in the first column. It is a nice quick way if you want to group two fit parameters together during fit. For example, if you put rgh.setA2 in the last column in the row of rgh.setA1, it literally means to group A1 and A2 together to have identical values during model fit. 
 * 	Note widget: here you can write down the information about the model fit, sample info and so on. The text info will be saved as well when saving the model file.
 * 	Error widget: all error message string will be redirected to be showing here.
+### Graphic Frame
+The Graphic Frame contains a tab Widget, which consist of Data widget, FOM widget, Pars widget, FOM scan widget and MSV widget. 
+* 	Data widget: display the data profiles (only used datasets) with filled circle symbols, simulated profiles in solid red lines (color can be changed), and calculated profiles for unrelaxed structure (for CTR data only).The figure layout will be expanded accordingly when more datasets are loaded. 
+* 	FOM widget: display the evolution of FOM (figure of merit) values during model running. It is a nice way to tell whether or not the model optimization is converged. You will see a more or less straight line spanning most part of the profile if the model fitting has converged. 
+* 	Pars widget: display the current best fit values of fit parameters in red filled circles. The values are normalized to range from 0 to 1 using the boundary of each parameter. Besides that, the bar chars illustrate the searching range at the current generation. An aggressive searching corresponds to a long searching bar. When a model is converged, you will most likely see all searching bars converged to a narrow line. This means you cannot improve your fit anymore, and you can stop the model run now.
+* 	MSV widget: render the 3D molecular structure based on the opengl rendering engine. You can change the view angle by pushing those buttons on the widget panel. The view angle can be changed as well by clicking and dragging inside the view panel. If you have defined several domains, you can also switch to a different domain by tweaking the spin box. The structure only displays the atoms on the top substrate layer and one sorbate molecule, and the chemical bonds are displayed in the sorbate molecule. The bond lengths are also marked in the figure. 
+* 	EDP widget: draw the electron density profile of the system you are fitting. The substrate surface is not necessarily at z=0, it is determined by the atom heights in the associated surface file and the offset height you used in the script. Only total electron density profile is displayed. If you need a fancier EDP, where you show EDP from different contributions, such as substrate, sorbate, water and even Fourier Synthesis from RAXR independent model results, you need to implement your script for this purpose. Contact me for a solution.
+### Code Frame
+Code Frame is the place where you display, modify your script. The main widget here is a plaintext editor, which has been styled to highlight Python key words. To use the modifyscript button, you need to define sorbate types, which are stored in a script module to be loaded in main GUI name space. In addition, you should also define name tags in the standard script file, so that the script block for defining sorbate can be located. It is a handy feature, but you don’t have to use it if you don’t know how to get around with the coding trick. The functionality of choosing predefined sorbate type is now only implemented in the model related to CO2 reduction on Cu(100) surface. In addition, it should be noted that you cannot mix-use tab-space and normal space in the editor, otherwise error will be prompted. Therefore, you should always use normal space for indentation. 
 
+The script will be compiled upon model simulation through “exec script_string”. After compiling, the variables and functions will be stored in the name space of model.script_module, which is defined in the main GUI frame class. I will elaborate below the guides to setup the script for model fitting.
+### Data format
+Data loader loads data file of contents in a special format. Data file is an ascii file, which must contain 8 columns of space separated numeric values. When the data file is loaded, the data loader will split the data values into multiple date sets according to the values of second and third columns. The rows with same values in both 2nd and 3rd columns will be grouped into one dataset. For example, rows with the 2nd column values of 0 and 3rd column values of 0 will be assigned to a separated data instance, which will be named as Dataset_00L.  For each dataset, a special name will be assigned to each column in the associated data instance. From column 1 to column 8, the corresponding names are ‘x’, ‘h’, ‘k’, ‘Y’, ‘y’, ‘error’, ‘BL’ and ‘dL’. While ‘x’, ‘y’, ‘error’ are direct attributes of the data instance, the others are stored in the extra_data attribute, which is a normal Python dictionary. For example, if we define a data instance with a name of data, one-to-one corresponding match between the original column in the data file and the name space defined in data instance is as follows: 
+* 1st column: `data.x`, 
+* 2nd column: `data.extra_data[‘h’]`, 
+* 3rd column: `data.extra_data[‘k’]`, 
+* 4th column: `data.extra_data[‘Y’]`, 
+* 5th column: `data.y`, 
+* 6th column: `data.error`, 
+* 7th column: `data.BL`,
+* 8th column: `data.dL`.
 
+When dealing with CTR/RAXR data, you stick to the data format as follows:
+1.   For CTR data, x column is L column, Y column is filled with 0
+1.   For RAXR data, x column is energy column, Y column is L column
+1.   h, k columns are holding H, K values
+1.   y column is holding background-subtracted intensity of CTR signal
+1.  BL and dL are two values for roughness calculation, of which BL represents smallest Bragg peak L along one rod, dL represents L interval spacing between two adjacent Bragg peak.
+
+If the data you want to load is not in CTR format, to make successful loading, assure:
+1. > your data file has 8 columns
+1. > columns are space-separated (or tab-separated)
+1. > you can add comment lines heading with "#"
+1. > if your data has <8 columns, then fill the unused columns with 0
+1. > to assess your data column, you should use the naming rule described above, although the real meaning of each column, eg x column, could be arbitrary depending on your data. For example, if you put frequency values to the first column(x column), then to access this column, you use data.x to achieve the frequency values.
+
+Data file of 8 columns should be enough to cover many different data format situations. You can freely format your datafile, as long as you remember which column corresponds to what and how to extract them from a data instance. If you fill, for example, frequency data in first column, then to extract them using `data.x`. If you do it differently by filling the frequency data in 8th column, the to extract them using `data.extra_data[‘dL’]`, which has no literal connection with the name “dL” to the meaning of your values (frequency). If you know the naming rule for a data instance, you should know how to extract the data column you would like to use in your model script. 
+### Script module
+Script module (named script_module) is a `module` attribute of the `model` instance, which is defined in the main GUI object.  `script_module` holds a name space, which include all object variables defined in your script. Besides that, it also holds the data list (named `data`), which is a list dataset instances. For example, you can achieve the first dataset instance using `model.script_module.data[0]`. Then obviously, `model.script_module.data[0].x` will return the first column of this dataset. As a user, you don’t need to manipulate script module for your modeling, but it can help you understand the logic flow map shown below.
+### Fit Parameters
+Defining fit parameters is an indispensable part of setting up a model. It is extremely flexible and convenient to define a fit parameter in SuPerRod. All you need to do is implementing the associated set function for each parameter. In other words, you should wrap a parameter as an property attribute of a class instance. Let’s take one class instance objects (obj1) as an example here. I define and initialize an attribute named attr1 in this object through: 
+`self.attr1 = 1`
+At the same time, I also define the associated set function for this attribute (you can also use the decorator `@property` for the same purpose).
+
+>   `	def setattr1(self, val): `
+>  	    `self.attr1 = val`
+
+With these steps, you have already defined a fit parameter and its set function. In the parameter table (Fig. 2, bottom right), you can filled one row of the first column with the set function name, i.e `obj1.setattr1`, then the program knows you want to fit the attribute `attr1` living in the name space of `obj1`. Besides this way, there is a built-in class object (`UserVars`) you can import to quickly set up a fit parameter. In your script, you can simply import it through `from models.utils import UserVars`. Then the same work shown above can be done in a much more concise and easier way: 
+
+>   `obj1 = UserVars()`
+>  `obj1.new_var(“attr1”,1)`
+
+In summary, you can create your fit parameters through defining the attribute of any class object along with its set function or using built-in class object (`UserVars`). Both ways could be helpful in different situations. 
+### Logic flow map
+With the knowledge of script module, data format and fit parameter, let’s put them together in one snapshot to understand the underlying logic flowing path for running the program. As shown in Fig. 6, SuPerRod is highly modularized with different objects living inside different name spaces. Data exchange between different object makes all the logic flowing pattern shown in Fig. 6. The main GUI object is the place where you are when you launch this program. The main GUI object holds the GUI widgets, which live in one of the three qt frames: Dataframe, Codeframe and Graphicframe. In addition, the main GUI object define a model attribute, which stores information of data, parameter, script and model fit configurations. We have discussed all these components above, so refer to the associated section if anything is unclear to you. To accomplish the fitting, run_fit is defined as well in the main GUI object. In run_fit, there is a solver attribute that connects to the defined model attribute. The fit looping is triggered by a switch (run button widget on the tool bar). Once the fit looping starts, a new thread is open for the optimization, where the calculation task will be chopped into sub-tasks being completed in parallel by different processors if available. The optimization evolves through many generations. After each generation, a pyqt signal will be emitted to be caught by main frame widgets. To respond to the signal, the fit parameter values will be updated. To avoid potentially long overhead time caused by 3D structure visualization, a timer is created to respond to the signal, when it is emitted the first time. The connection is open only once, and then will be close. Once the timer starts, it will trigger the updating of molecular structure rendering every 3 seconds. The optimization looping will continue moving forward until receiving a stop run signal, which can be triggered by pressing the stop model button on the tool bar.
 ![img](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/logic_flow_map.png)
+# Setup a model from scratch
+To set up a model, you need a data file of specific format (refer to Data format section before), model script, and fit parameters. You should define the fit parameters inside the model script. Play with those examples below to get yourself being more familiar with model setup. To run your model script well, you need two minimum components in your script. First is the definitions of fit parameters, and second is a function named Sim at the end of the script. This Sim function is mandatory. It takes the first argument of data, which is a list of dataset instance. The body of Sim function is the place where you implement the calculation of the y variable (eg. structure factor for CTR model) you want to fit. This function should return a three-member tuple. The 1st tuple member is a list of y variable values calculated from the model, 2nd tuple member is a penalty factor, which should be set to 1 if you don’t have any penalty function of place a constraint. The last tuple member is a list of weighting factors scaled to the calculated FOM value for each dataset. You can assign different weighting factos for different datasets during fit. This way, the fit subroutine will bias towards making better fit to the dataset with larger weighting factor. You can simply set the scaling factor to 1 for each dataset to disable the weighting strategy. We will talk about some API functions for CTR structure factor calculations that are implemented in SuPerRod.
+# Introduction of differential evolution
+The optimization algorithm used in SuPerRod is differential evolution, which is a method that optimizes a problem by iteratively trying to improve a candidate solution according to a given measure of quality. In this process, new generation with better fitting quality will be generated from the parent generation. Refer to Fig.7 for the workflow of differential evolution. Some basic concepts are listed here.
+* 	Each generation is a container of vector, and each vector is a set of fit parameter values. Each vector corresponds to a FOM value, which determines the fitting quality. The population size is arbitrarily set. 
+* 	To start with, the parent generation is created on a random basis. 
+* 	Then each vector in the parent generation will be mutated by applying a mutation rule.  The pbase here is the vector with best fit quality, Km is a fit factor, ranging from 0 to 1, which determines the searching range. Pr1 and Pr2 are two vectors randomly selected from the parent generation.
+* 	With this mutation step, we come up with the mutated generation. Now we apply a selection rule to each vector in the mutated generation to compute the trial generation. Here the Kr is the selection factor, ranging from 0 to 1, which defines the searching aggressiveness.  Rand is a random number from 0 to 1. 
+* 	As the last step, we simply compare the FOM value of each vector in parent generation to that in the trial generation. The vector with better FOM will proceed to the next generation.
+* 	We repeat the mutation and trial method on the new generation to come to next generation. This process will be repeated again and again until we arrive at the final generation. 
+As you can see, the new generation always has a better FOM value than the old generation. That way, we get a better and better fit in differential evolution. This is basically how DE works.
 
