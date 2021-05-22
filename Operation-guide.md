@@ -1,4 +1,8 @@
 In this section, the functions of different components will be illustrated, including widgets, modules (data, script and parameter instance). Understanding these components will help you understand the underlying logic of working with SuPerRod.
+
+![Fig2](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/main_frame2.png)
+Figure 2. Layout of main GUI frame, three main widget frames, including Dataframe, Graphicframe and Codeframe, are labelled along with the associated constituent tab-widgets.
+
 ## Introduction of widgets
 The main GUI frame (Fig.2) consist of three tab-widget frames, including Dataframe, Graphicframe and Codeframe. You can hide or show these frames by clicking the associated menu item in View tab. You can also resize these frames by click and drag around the associated splitter. On the tool bar, you can find tool icons for, from left to right, 
 * 	initializing a new model: this will empty all the metadata holding by the current model, and a dialog will be prompted to ask for saving current model or not.
@@ -13,6 +17,9 @@ The main GUI frame (Fig.2) consist of three tab-widget frames, including Datafra
 * 	Start/stop batch run: With SuPerRod, it is possible to run your model in a batch mode. The batch run can be started under two different modes. Either run on a single model file, where the fit parameter will be rolling stepwise in each batch task. It is reserved to run a model-independent RAXS model, where each RAXS spectrum is only dependent on five parameters. In this mode, the used data and fitted parameters (5 in one set) will move forward accordingly in the batch process. The other mode is a real batch mode, where you load in a bunch of model files from the model files panel. These model files will be run one after another until the optimization of every loaded model file is finished. 
     To follow up, functions of widgets on each frame will be illustrated in detail.  
 ### Data Frame
+
+![data_frame](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/data_frame.png)
+
 Dataframe contains one tabWidget, which consist of a Navigator widget, Data widget,  a Viewer widget, a Solver widget, a Grid widget, a Note widget and an Error widget. 
 * 	Navigator widget: a container, where you can load all model (*.rod) files in a folder. Double click of the model will launch this model file. If you want to push them to a queue, then click ‘Hook to queue’, which is a ‘must do’ step to start a batch run. If you want to remove these models from queue, then click ‘purge from queue’.
 * 	Data widget: a table widget of 5 columns, most are self-explainable. DataID assigns the id of each dataset taking the naming rule of form “Data-HKL”.  fmt column by default are occupied by string of “sym:6bw;l:3r”, which can be changed according to the plotting style you want. The first part of the string before “;” specifies the symbol size (6 here) and symbol filled color (“w”) and symbol edge color (“b”). The second part of the string specify the line color (‘r’) and line width (3) for simulated profiles. Change these string tags accordingly. Acceptable color tags are: “r”, “b”, “k”, “w”, “y”, “m”, “g”.
