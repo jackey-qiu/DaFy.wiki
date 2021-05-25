@@ -25,4 +25,12 @@ On the top of the poped dialog, most information blocks are straighforward.
 * Bulk structure file:  give the full path to the bulk file
 * Lattice parameters: give the lattice parameters in a square bracket. eg [1,1,1,90,90,90] corresponding to [a,b,c,alpha,beta,gamma]
 * Surface offset: the correction factors for x and y coordinates if the basis vector c is not defined such that it go through one lattice point. The result is that the arbitrary define c vector is not a space-filling vector, we need extra two correction factors in the calculation of momentum transfer Q in the defined surface coordinate system. Refer to [Trainor et al_2002](https://onlinelibrary.wiley.com/doi/abs/10.1107/S0021889802013985) for details. If you choose the unit cell in a traditinal way that features space-filling in all directions, then this offset will be 0 in a format of `{'delta1': 0.0, 'delta2': 0.0}`.
+* Energy: give the X-ray energy in keV you used for collecting CTR data
+## RAXS information
+If you are not familiar with RAXS technique, refer to this paper [Parks_Fenter_2002](https://onlinelibrary.wiley.com/doi/abs/10.1107/S0021889806053131) for details.
+* RAXS_el: give the resonant element
+* Edge (ev): give the absorbtion edge you used for collection RAXS data
+* RAXS dataset number: how many RAXS dataset do you have?
+* Fit mode: either MI for model-independent model or MD for model-dependnet mode
+* f1f2 file: full path to the file for Anomalous Scattering Coefficients(f' and f").The file has three columns, which correspond to f', f" and energy (in eV). Values are space seperated. See one example here.
 
