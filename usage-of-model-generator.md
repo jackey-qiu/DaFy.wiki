@@ -37,7 +37,7 @@ If you are not familiar with RAXS technique, refer to this paper [Parks_Fenter_2
 * folder: give the folder path where you store all the surface files
 * files: file names of surface file. You can give multiple file names here, files must be space sperated.
 * Extract button: extract the surface file information. You should see a table view listing all the atom information in the surface files. Note the slab column contains incremental integers according to the index of surface domain. If you have two surface files, then the rows with slab index of 1 represent atoms from first domain, while index of 2 represent atoms from second domain.
-   * You can define atom_group by editing the last column.
-   * By default, the values are all NaN in the last column. A value of NaN will be ignored for making atom group. 
+   * You can define atom_group by editing the last column. You can group atoms from the same domain or different domains together.
+   * By default, the values are all NaN in the last column. A value of NaN will be ignored for creating atom group. 
    * For example, if you want to group atoms from first atomic layer together, you can type in a name different from NaN in rows of the associated atoms. For atom group, you can further define the sym_matrix, which is a list containing 9 values (will be reshapped to 3*3 matrix) defining the symmetry relation among groupped atoms. By default, all groupped atoms move in the same way (same direction by same amount).
-
+* DrawStructure: will render a 3by3 molecular structure with each atom marked by its id. You need to pick those atoms you want to display by setting the show column values (0 not showing, 1 showing) in the abovementioned tableview. Normally, we only want to show the top few atom layers to better locate the potential surface binding sites. Note the label of each atom is made of its id and the translation offset. For example a label of 'Fe1_1_0x' will mean atom of id 'Fe1_1_0' shifted by 1 unit cell in positive x direction (a axis). These labels are very useful for setting sorbate binding geometry, which will be discussed in the following section.
