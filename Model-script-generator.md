@@ -20,6 +20,7 @@ Before going, you should have the bulk file and the surface files ready.
 
 # Going through the script generator step by step
 In the code panel of the main GUI, push the button 'GenrateScript' to open the script generator dialog panel. You will see a dialog widget poping up like the following screenshot figure. Here you need to fill out the information for Bulk and RAXS. Besides, there are another three tab widgets to be filled, i.e. Surface, Sorbate, Script. Let's take at look at this one by one in the following sections.
+![code_generator1](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/code_generator1.png)
 ## Bulk information
 On the top of the poped dialog, most information blocks are straighforward. 
 * Bulk structure file:  give the full path to the bulk file
@@ -49,9 +50,7 @@ The whole idea of defining seemingly complicated binding geometry objects is to 
 In the following sections, I will elaborate all predefined geometry modes.
 * TrigonalPyramid motif: The sorbate element sit at the apex (A) that from a pyramid with three coordinated atoms (O1, O2, O3), see he figure below to learn the geometrical relation in the configuration.
     * BD_CASE_TP: bidentate binding mode (two of coordinated atoms are provided by substrate surface atoms). Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
-
-![BD_TP](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/BD_TP_geometry.png)
-
+   * ![BD_TP](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/BD_TP_geometry.png)
         * **sorbate**: index of sorbate,same as the spinBox value. You can define multiple sorbates on the same surface substrate by simply changing the sorbate index.
         * **motif**: BD_CASE_TP (dont touch this cell)
         * **ids**: two-item list, which you define the ids of sorbate element and one extra coordinated atom (note the other two are from substrate). You can define the name in your own style as long as they are not used in the substrate and bulk unit cell.
