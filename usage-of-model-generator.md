@@ -15,4 +15,4 @@ Before going, you should have the bulk file and the surface files ready.
 * The atomic structure defined in surface file is not necessarily the same as bulk file. You can define arbitrarily the surface atoms considering factors, like termination difference, surface reconstruction.
 * Unique names should also be respected in making your surface files. The atom names should not chosen from those that have been used in bulk file.
 * You can define multiple surface files, each surface file will correspond to one domain in the CTR model.
-* See one example of  
+* See one example of [surface file](https://github.com/jackey-qiu/DaFy/blob/master/util/batchfile/hematite_rcut/full_layer2.str)
