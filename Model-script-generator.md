@@ -47,8 +47,11 @@ In CTR model, we often need to deal with sorbate species that are associated wit
 The whole idea of defining seemingly complicated binding geometry objects is to make the model fitting in a sensible way. It is definetly better to vary the geometry parameters (e.g. bond length, bond angle) (called geometry mode from here on) than to directly manipulate the atom positions through changing the coordinates during model fitting (called coordinates mode afterwards). The danger of changing atom coordinates lies in the fact that we cannot predict how the atom will move and how the binding geometry will look like in the end. On the contrary, in the geometry mode through changing the bond length/bond angle or relative rotation angle, the binding geomtry is always guaranteed during model fit, which also speed up the convergence of model fit.  
 
 In the following sections, I will elaborate all predefined geometry modes.
-* TrigonalPyramid motif: The sorbate element sit at the apex (A) that from a pyramid with three coordinated atoms (O1, O2, O3).
+* TrigonalPyramid motif: The sorbate element sit at the apex (A) that from a pyramid with three coordinated atoms (O1, O2, O3), see he figure below to learn the geometrical relation in the configuration.
     * BD_CASE_TP: bidentate binding mode (two of coordinated atoms are provided by substrate surface atoms). Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
+
+![BD_TP](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/BD_TP_geometry.png)
+
         * **sorbate**: index of sorbate,same as the spinBox value. You can define multiple sorbates on the same surface substrate by simply changing the sorbate index.
         * **motif**: BD_CASE_TP (dont touch this cell)
         * **ids**: two-item list, which you define the ids of sorbate element and one extra coordinated atom (note the other two are from substrate). You can define the name in your own style as long as they are not used in the substrate and bulk unit cell.
