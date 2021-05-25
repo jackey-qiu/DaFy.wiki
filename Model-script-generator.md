@@ -72,7 +72,8 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
-   * TD_CASE_TP: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
+   * TD_CASE_TP: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). The given three coordinates will not form an equilateral triangle. To make a dummpy equilateral triangular base for the pyramid construction, we stick the a scheme shown in the following figure to calculate the dummpy point. Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
+   * ![TD_mode](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/TD_mode.png)
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
         * **motif**: always TD_CASE_TP
         * **ids**: one item list, id for the sorbate atom.
