@@ -61,6 +61,11 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **mode**: BD, means bidentate. Should not change it.
         * **mirror**: bool, define the handedness of the foriegn coordinated atom in reference to the sorbate atom. The effect you will see is the atom will be placed either left (mirror = True) or right (mirror = False) side of the plane formed by sorbate atom and two surface binding site atoms.
         * **switch**: bool, just change the order of attach_atm_ids. If you see the sorbate atoms are burried inside the surface substrate, then you don't have the switch set right. In this case, just set the switch to the other possible case (either True or False).
-
-
+        * **top_angle**: angle of O-A-O in degree.
+        * **phi**: rotation angel in degree. The surface complex motif rote about the axis (defined by the surface binding site atoms) by this degree. When phi = 0, A, two surface binding site atoms and the anchor atom will be coplanar.
+        * **edge_offset**: list of two items defining the offset (in Å) of one A-O (O from substrate surface) and one A-O (O is the foriegn coordinated atom).
+        * **angle_offset**: angle offset in degreee (can be negative or positive number)to define the position of foriegn coordinated atom.
+        * **lat_pars**: lattice parameters you already defined above.
+        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
+        * **T_inv**: this is just inverse of T described above.
    
