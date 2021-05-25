@@ -32,5 +32,6 @@ If you are not familiar with RAXS technique, refer to this paper [Parks_Fenter_2
 * Edge (ev): give the absorbtion edge you used for collection RAXS data
 * RAXS dataset number: how many RAXS dataset do you have?
 * Fit mode: either MI for model-independent model or MD for model-dependnet mode
-* f1f2 file: full path to the file for Anomalous Scattering Coefficients(f' and f").The file has three columns, which correspond to f', f" and energy (in eV). Values are space seperated. See one example here.
+* f1f2 file: full path to the file for Anomalous Scattering Coefficients(f' and f").The file has three columns, which correspond to f', f" and energy (in eV). Values are space seperated. See one example [f1f2](https://github.com/jackey-qiu/DaFy/blob/master/util/batchfile/hematite_rcut/As_K_edge_March28_2018.f1f2) here.
+
 
