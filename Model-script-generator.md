@@ -49,18 +49,18 @@ The whole idea of defining seemingly complicated binding geometry objects is to 
 In the following sections, I will elaborate all predefined geometry modes.
 * TrigonalPyramid motif: The sorbate element sit at the apex (A) that from a pyramid with three coordinated atoms (O1, O2, O3).
     * BD_CASE_TP: bidentate binding mode (two of coordinated atoms are provided by substrate surface atoms). Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
-        * sorbate: index of sorbate,same as the spinBox value. You can define multiple sorbates on the same surface substrate by simply changing the sorbate index.
-        * motif: BD_CASE_TP (dont touch this cell)
-        * ids: two-item list, which you define the ids of sorbate element and one extra coordinated atom (note the other two are from substrate). You can define the name in your own style as long as they are not used in the substrate and bulk unit cell.
-        * anchor_id: the id of sorbate element (one of the ids defined above)
-        * substrate_domain: the object name of substrate domain. This name has to be unique if there are multiple surface domains. You can name it like surface_1 for domain 1, surface_2 for domain 2 and so on. Keep this simple.   
-        * attach_atm_ids: the ids of atoms from surface unit cell (the two binding sites of the surface complex species). It is a good place where you should switch to the surface tab to see the molecular structure and get the surface atoms that you want to consider for surface complexation.
-        * offset: x, y translation symmetry tag (either None, '+x', '-x', '+y'or '-y') of the binding site atoms. This tag info can be read out from the molecular structure view as well.
-        * anchor_ref: id for the anchor atoms. This anchor ref is used to define a reference such that when the rotation angle phi = 0 (see below for definition of phi), this anchor atom is coplaner with the sorbate atom and two binding site atoms (atoms with ids defined in attach_am_ids). You can set the associated metal center that form a substrate structural motif containing two binding site atoms. If those two binding site atoms are of same height, you can just set it to None.
-        * anchor_offset: x, y translation symmetry tag for anchor_ref atom as defined in aforementioned offset.
-        * mode: BD, means bidentate. Should not change it.
-        * mirror: bool, define the handedness of the foriegn coordinated atom in reference to the sorbate atom. The effect you will see is the atom will be placed either left (mirror = True) or right (mirror = False) side of the plane formed by sorbate atom and two surface binding site atoms.
-        * switch: bool, just change the order of attach_atm_ids. If you see the sorbate atoms are burried inside the surface substrate, then you don't have the switch set right. In this case, just set the switch to the other possible case (either True or False).
+        * **sorbate**: index of sorbate,same as the spinBox value. You can define multiple sorbates on the same surface substrate by simply changing the sorbate index.
+        * **motif**: BD_CASE_TP (dont touch this cell)
+        * **ids**: two-item list, which you define the ids of sorbate element and one extra coordinated atom (note the other two are from substrate). You can define the name in your own style as long as they are not used in the substrate and bulk unit cell.
+        * **anchor_id**: the id of sorbate element (one of the ids defined above)
+        * **substrate_domain**: the object name of substrate domain. This name has to be unique if there are multiple surface domains. You can name it like surface_1 for domain 1, surface_2 for domain 2 and so on. Keep this simple.   
+        * **attach_atm_ids**: the ids of atoms from surface unit cell (the two binding sites of the surface complex species). It is a good place where you should switch to the surface tab to see the molecular structure and get the surface atoms that you want to consider for surface complexation.
+        * **offset**: x, y translation symmetry tag (either None, '+x', '-x', '+y'or '-y') of the binding site atoms. This tag info can be read out from the molecular structure view as well.
+        * **anchor_ref**: id for the anchor atoms. This anchor ref is used to define a reference such that when the rotation angle phi = 0 (see below for definition of phi), this anchor atom is coplaner with the sorbate atom and two binding site atoms (atoms with ids defined in attach_am_ids). You can set the associated metal center that form a substrate structural motif containing two binding site atoms. If those two binding site atoms are of same height, you can just set it to None.
+        * **anchor_offset**: x, y translation symmetry tag for anchor_ref atom as defined in aforementioned offset.
+        * **mode**: BD, means bidentate. Should not change it.
+        * **mirror**: bool, define the handedness of the foriegn coordinated atom in reference to the sorbate atom. The effect you will see is the atom will be placed either left (mirror = True) or right (mirror = False) side of the plane formed by sorbate atom and two surface binding site atoms.
+        * **switch**: bool, just change the order of attach_atm_ids. If you see the sorbate atoms are burried inside the surface substrate, then you don't have the switch set right. In this case, just set the switch to the other possible case (either True or False).
 
 
    
