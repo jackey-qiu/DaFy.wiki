@@ -9,6 +9,7 @@ Before going, you should have the bulk file and the surface files ready.
 * You can add comments by heading the row with '#'.
 * Atoms defined in bulk file are freezed and should not be changed in the CTR model. 
 * You need only one bulk file for a CTR model.
+* See one example of [bulk file](https://github.com/jackey-qiu/DaFy/blob/master/util/batchfile/hematite_rcut/bulk.str)
 #### What is surface file? Surface file an ascii file containing information of all atoms in one surface unit cell.
 * The file format is the same as bulk file (8 columns, comma seperted ...)
 * Atom coordinates are determined based on a unit cell of origin at (0,0,0). The physical offset of 1 unit cell height from bulk slab will be taken care of in the API function for structure factor calculation.
@@ -16,3 +17,12 @@ Before going, you should have the bulk file and the surface files ready.
 * Unique names should also be respected in making your surface files. The atom names should not chosen from those that have been used in bulk file.
 * You can define multiple surface files, each surface file will correspond to one domain in the CTR model.
 * See one example of [surface file](https://github.com/jackey-qiu/DaFy/blob/master/util/batchfile/hematite_rcut/full_layer2.str)
+
+# Going through the script generator step by step
+In the code panel of the main GUI, push the button 'GenrateScript' to open the script generator dialog panel. You will see a dialog widget poping up like the following screenshot figure. Here you need to fill out the information for Bulk and RAXS. Besides, there are another three tab widgets to be filled, i.e. Surface, Sorbate, Script. Let's take at look at this one by one in the following sections.
+## Bulk information
+On the top of the poped dialog, most information blocks are straighforward. 
+* Bulk structure file:  give the full path to the bulk file
+* Lattice parameters: give the lattice parameters in a square bracket. eg [1,1,1,90,90,90] corresponding to [a,b,c,alpha,beta,gamma]
+* Surface offset: the correction factors for x and y coordinates if the basis vector c is not defined such that it go through one lattice point. The result is that the arbitrary define c vector is not a space-filling vector, we need extra two correction factors in the calculation of momentum transfer Q in the defined surface coordinate system. Refer to [Trainor et al_2002](https://onlinelibrary.wiley.com/doi/abs/10.1107/S0021889802013985) for details. If you choose the unit cell in a traditinal way that features space-filling in all directions, then this offset will be 0 in a format of `{'delta1': 0.0, 'delta2': 0.0}`.
+
