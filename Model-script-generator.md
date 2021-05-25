@@ -72,4 +72,18 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
-   
+   * TD_CASE_TP: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
+        * **sorbate**: sorbate index, same definition as in BD_CASE_TP
+        * **motif**: always TD_CASE_TP
+        * **ids**: one item list, id for the sorbate atom.
+        * **els**: one item list, element symbol for the sorbate atom.
+        * **anchor_id**: id for the sorbate atom.
+        * **substrate_domain**: the object name of substrate domain. See more details in the case of BD_CASE_TP.
+        * **attach_atm_ids**: the ids of three binding site atoms. 
+        * **offset**: x, y translation symmetry tag (either None, '+x', '-x', '+y'or '-y') of the surface binding site atoms.
+        * **mode**: TD, means tridentate. Should not change it.
+        * **mirror**: bool, define the handedness of the sorbate atom. If sorbate atom is burried in the substrate, then you should set mirror to the other bool value.
+        * **top_angle**: same definition as above.
+        * **lat_pars**: lattice parameters you already defined above.
+        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
+        * **T_inv**: this is just inverse of T described above.
