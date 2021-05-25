@@ -33,5 +33,11 @@ If you are not familiar with RAXS technique, refer to this paper [Parks_Fenter_2
 * RAXS dataset number: how many RAXS dataset do you have?
 * Fit mode: either MI for model-independent model or MD for model-dependnet mode
 * f1f2 file: full path to the file for Anomalous Scattering Coefficients(f' and f").The file has three columns, which correspond to f', f" and energy (in eV). Values are space seperated. See one example [f1f2](https://github.com/jackey-qiu/DaFy/blob/master/util/batchfile/hematite_rcut/As_K_edge_March28_2018.f1f2) here.
-
+## Surface slabs information
+* folder: give the folder path where you store all the surface files
+* files: file names of surface file. You can give multiple file names here, files must be space sperated.
+* Extract button: extract the surface file information. You should see a table view listing all the atom information in the surface files. Note the slab column contains incremental integers according to the index of surface domain. If you have two surface files, then the rows with slab index of 1 represent atoms from first domain, while index of 2 represent atoms from second domain.
+   * You can define atom_group by editing the last column.
+   * By default, the values are all NaN in the last column. A value of NaN will be ignored for making atom group. 
+   * For example, if you want to group atoms from first atomic layer together, you can type in a name different from NaN in rows of the associated atoms. For atom group, you can further define the sym_matrix, which is a list containing 9 values (will be reshapped to 3*3 matrix) defining the symmetry relation among groupped atoms. By default, all groupped atoms move in the same way (same direction by same amount).
 
