@@ -146,3 +146,20 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+   * **OS_CASE_TH**: outer-sphere binding mode (no coordinated atoms are provided by substrate surface atoms). 
+        * **sorbate**: sorbate index, same definition as in BD_CASE_TP
+        * **motif**: always OS_CASE_TH
+        * **ids**: five item list, ids for the sorbate atom and four foreign coordinated atoms.
+        * **els**: five item list, element symbols for the constituent atoms.
+        * **anchor_id**: id for the sorbate atom.
+        * **substrate_domain**: the object name of substrate domain. See more details in the case of BD_CASE_TP.
+        * **attach_atm_ids**: one item list containing the id of surface binding site atom. This is a dummpy site, which will not be anchored by sorbate atoms in the outer-sphere binding mode. This atom serves as a reference for setting the height offset of surface complex species. The height of sorbate atom will be set relative to the height of this atom.
+        * **offset**: x, y translation symmetry tag (either None, '+x', '-x', '+y'or '-y') of the surface binding site atoms.
+        * **mode**: OS, means outher-sphere binding mode. Should not change it.
+        * **r_sorbate_O**: the bond length of covalent bond of sorbate-O. A negative r value will flip the motif upside down.
+        * **phi**: rotation angle along z axis (alias to the rotation_z defined below)
+        * **rotation_x**: rotation angle along x axis (a basis vector)
+        * **rotation_y**: rotation angle along y axis (b basis vector)
+        * **rotation_z**: rotation angle along z axis (c basis vector)
+        * **lat_pars**: lattice parameters you already defined above.
+        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
