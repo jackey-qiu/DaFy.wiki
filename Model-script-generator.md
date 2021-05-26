@@ -72,6 +72,7 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+
    * **TD_CASE_TP**: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). The given three coordinates will not form an equilateral triangle. To make a dummpy equilateral triangular base for the pyramid construction, we stick to the scheme shown in the following figure to calculate the dummpy point. Note in the following figure the geometry solution is for octahedra motif. However, the way to calculate the dummpy point is also fit in this case. Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
    * ![TD_mode](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/TD_mode.png)
    * Figure. _Geometrical solution of the Sb position in a tridentate binding mode (A1, A2, and A3 represent three anchored O atoms forming the tridentate binding site). A bisecting plane through the center point of A1A2 (o) is used to find a dummy point A3’ which forms an equilateral triangle with A1 and A2 and is nearest to A3. To locate A3’, a circle centered at o on the bisecting plane is drawn with a radius which makes each point on the circle form an equilateral triangle with A1 and A2. Then A3 is projected on the bisecting plane to point A3prj, which is connected to point o. Based on this, oA3prj will cross the dummy point A3’ on the circle. With dummy point A3’ computed, the position for Sb (shown as purple ball labeled Sb) as well as positions for the other three distal oxygens (red balls without labels) can be calculated by knowing the dihedral angles (OSbO) is 90° and the SbO bond length. Note the dummy point A3’ does not exist in the real model structure; it only serves as a reference to calculate the Sb and distal O atom positions in a regular octahedral geometry._
@@ -149,6 +150,7 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+
    * **OS_CASE_TH**: outer-sphere binding mode (no coordinated atoms are provided by substrate surface atoms). 
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
         * **motif**: always OS_CASE_TH
@@ -167,6 +169,7 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+
 * **Octahedra motif**: The sorbate element sit at the center of an octahedra, of which six corners are occupied by coordinated atoms (usually O atom). To ease the following description, let's make the following definitions. sorbate atom: the atom that occupy the center of the tetrahedra motif; foreign coordinated atoms: the coordinated atoms that are not from substrate slab; surface binding site atoms: the coordinated atoms that are from the substrate slab. Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
    * **BD_CASE_OH**: bidentate binding mode (two of coordinated atoms are provided by substrate surface atoms). The items in the setting table:
         * **sorbate**: index of sorbate,same as the spinBox value. You can define multiple sorbates on the same surface substrate by simply changing the sorbate index.
@@ -189,6 +192,7 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+
    * **TD_CASE_OH**: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). Refer to case of TD_CASE_TP for how to compute the dummpy point.
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
         * **motif**: always TD_CASE_OH
@@ -204,6 +208,7 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+
    * **OS_CASE_OH**: outer-sphere binding mode (no coordinated atoms are provided by substrate surface atoms). 
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
         * **motif**: always OS_CASE_OH
