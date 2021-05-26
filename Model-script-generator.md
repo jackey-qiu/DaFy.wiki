@@ -19,7 +19,7 @@ Before going, you should have the bulk file and the surface files ready.
 * See one example of [surface file](https://github.com/jackey-qiu/DaFy/blob/master/util/batchfile/hematite_rcut/full_layer2.str)
 
 # Going through the script generator step by step
-In the code panel of the main GUI, push the button 'GenrateScript' to open the script generator dialog panel. You will see a dialog widget poping up like the following screenshot figure. Here you need to fill out the information for Bulk and RAXS. Besides, there are another three tab widgets to be filled, i.e. Surface, Sorbate, Script. Let's take at look at this one by one in the following sections.
+In the code panel of the main GUI, push the button 'GenrateScript' to open the script generator dialog panel. You will see a dialog widget poping up like the following screenshot figure. Here you need to fill out the information for Bulk and RAXS. Besides, there are another three tab widgets to be filled, i.e. Surface, Sorbate, Script. Let's take at look at this one by one in the following sections. Notice there are three handy buttons on top are available to quickly load the associated bulk file and surface file and crystal lattice parameters for either hematite (1-102), or Cu(001) or muscovite (001). If you will work on one of these substrate, you can take advantage of the preset button. If not, then you need to manually fill in all those missing information according to the following guidance.
 
 ![code_generator1](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/code_generator1.png)
 
