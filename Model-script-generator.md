@@ -108,6 +108,8 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **rotation_z**: rotation angle along z axis (c basis vector)
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
+        * **T_inv**: this is just inverse of T described above.
+
 * **Tetrahedra motif**: The sorbate element sit at the center of a tetrahedra, of which four corners are occupied by coordinated atoms (usually O atom). To ease the following description, let's make the following definitions. sorbate atom: the atom that occupy the center of the tetrahedra motif; foreign coordinated atoms: the coordinated atoms that are not from substrate slab; surface binding site atoms: the coordinated atoms that are from the substrate slab. Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
    * **BD_CASE_TH**: bidentate binding mode (two of coordinated atoms are provided by substrate surface atoms). The items in the setting tablee.
         * **sorbate**: index of sorbate,same as the spinBox value. You can define multiple sorbates on the same surface substrate by simply changing the sorbate index.
@@ -130,6 +132,7 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+
    * **TD_CASE_TH**: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). Refer to case of TD_CASE_TP for how to compute the dummpy point.
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
         * **motif**: always TD_CASE_TH
@@ -163,6 +166,7 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **rotation_z**: rotation angle along z axis (c basis vector)
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
+        * **T_inv**: this is just inverse of T described above.
 * **Octahedra motif**: The sorbate element sit at the center of an octahedra, of which six corners are occupied by coordinated atoms (usually O atom). To ease the following description, let's make the following definitions. sorbate atom: the atom that occupy the center of the tetrahedra motif; foreign coordinated atoms: the coordinated atoms that are not from substrate slab; surface binding site atoms: the coordinated atoms that are from the substrate slab. Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
    * **BD_CASE_OH**: bidentate binding mode (two of coordinated atoms are provided by substrate surface atoms). The items in the setting table:
         * **sorbate**: index of sorbate,same as the spinBox value. You can define multiple sorbates on the same surface substrate by simply changing the sorbate index.
@@ -217,3 +221,4 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **rotation_z**: rotation angle along z axis (c basis vector)
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
+        * **T_inv**: this is just inverse of T described above.
