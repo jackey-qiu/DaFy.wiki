@@ -4,7 +4,9 @@ Each subMotif is a specific C-O compound. The constituent atoms will be coplanar
     1. Which atoms will lie down flat above the substrate surface plane? These atoms will have the same height as the anchor atom.
     1. Except for the main anchor atom, you need to specify the anchor atoms (can be the main anchor atom or other constituent atoms) for all the rest atoms. With anchor atoms being defined, the position of each atom can be calculated in a polar coordinate system that origin at the associated anchor atom by specifing the radial coordinate r and the angular coordinates  φ, θ. We fix the angular coordinate φ (azimuth angle) to 0, and freely define the zenith angle as needed. In other words, all constituent atoms share one azimuth angle, and thus are coplanar. The orientation of the compound can be changed by rotating the whole compound molecule along x-axis, y-axis and z axis with each axis passing through the main anchor atom.
     1. Note by default, the initial zenith angles are all set to the same value. You should modify these values accordingly to create a C-O compound of expected structure.
+
 ![polar_coords](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/polar_coordinate.png)
+
    * There are five predefined subMotifs available to choose, including OCCO, CCO, CO, CO3, CO2. The items in the setting tables are the same. Here only give one example for the case of OCCO.
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
         * **motif**: always OCCO
