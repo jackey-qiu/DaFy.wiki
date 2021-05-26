@@ -130,3 +130,19 @@ In the following sections, I will elaborate all predefined geometry modes.
         * **lat_pars**: lattice parameters you already defined above.
         * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
         * **T_inv**: this is just inverse of T described above.
+   * **TD_CASE_TH**: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). Refer to case of TD_CASE_TP for how to compute the dummpy point.
+        * **sorbate**: sorbate index, same definition as in BD_CASE_TP
+        * **motif**: always TD_CASE_TH
+        * **ids**: two item list, id for the sorbate atom and one foreign coordinated atom.
+        * **els**: two item list, element symbols for the sorbate atom and foreign coordinated atom.
+        * **anchor_id**: id for the sorbate atom.
+        * **substrate_domain**: the object name of substrate domain. See more details in the case of BD_CASE_TP.
+        * **attach_atm_ids**: the ids of three binding site atoms. 
+        * **offset**: x, y translation symmetry tag (either None, '+x', '-x', '+y'or '-y') of the surface binding site atoms.
+        * **mode**: TD, means tridentate. Should not change it.
+        * **mirror**: bool, define the handedness of the sorbate atom. If sorbate atom is burried in the substrate, then you should set mirror to the other bool value.
+        * **center_offset**: moving the sorbate atom away from its ideally calculated positino along the axis formed by the tetrahedra center and the foriegn coordinated atom by this center_offset (Å). The effect is either pushing the sorbate atom down or pulling it up.
+        * **edge_offset**: instead of moving sorbate atom, here move the foreign coordinated atom along the same axis.
+        * **lat_pars**: lattice parameters you already defined above.
+        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
+        * **T_inv**: this is just inverse of T described above.
