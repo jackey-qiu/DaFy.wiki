@@ -4,6 +4,7 @@
 * ### [**Benchmark features**](https://github.com/jackey-qiu/DaFy/wiki/Benchmark-features)
 * ### [**Installation guide**](https://github.com/jackey-qiu/DaFy/wiki/Installation-setup-guide)
 * ### [**Operation guide**](https://github.com/jackey-qiu/DaFy/wiki/Operation-guide)
+* ### [**CTR conceptual model**](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model)
 * ### [**Set up model from scratch**](https://github.com/jackey-qiu/DaFy/wiki/Setup-a-model-from-scratch)
    * ### [**Model script generator**](https://github.com/jackey-qiu/DaFy/wiki/Model-script-generator)
 * ### [**Differential evolution**](https://github.com/jackey-qiu/DaFy/wiki/Differential-evolution)
