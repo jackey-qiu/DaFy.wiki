@@ -1,4 +1,4 @@
-Here I will give a list of important API functions used very often in CTR modeling to help you better understand your model script.
+Here I will give a list of important API functions frequently used in CTR modeling to help you better understand your model script.
 ### UnitCell
 UnitCell is a class object defined in the module file sxrd_dafy.py, which is located at DaFy/models/structure_tools. It is used to create a unitcell object responsible for q calculation for any (H,K,L).
 Example to use it
@@ -10,4 +10,19 @@ h, k, l = [0,0,0],[0,0,0],[0.1,0.2,0.3]
 unitcell.abs_hkl(h, k, l)#This is equal to the inverse lattice spacing 1/d_hkl
 q_par,q_ver = unitcell.q_par_q_ver(h, k, l) #calculate the q vector in horizontal direction and vertical direction
 ```
-
+### Slab
+Slab is an important class object to build CTR structure model, including bulk slab, surface slab and sorbate slab. This class instance stores the information of atoms in one unitcell. This class object is also defined in the module file sxrd_dafy.py. 
+Example to create a bulk slab
+```python
+import models.structure_tools.sxrd_dafy as model
+bulk = model.Slab(T_factor='u')
+#add one atom in the slab, you can use a for loop to add multiple atoms
+bulk.add_atom(id='atom_id_1', element = 'O', x =0, y=0, z=0, u = 0.1, oc = 1.0, m = 1.0)
+```
+It worths mentioning here the meaning of T_factor attribute. The attribute T_factor is a tag for two different interpretations of Thermal factor, which can be either 'u' or 'B'. When T_factor = 'u', it represent the `u` you give in `add_atom` is the Gaussian distribution width due to thermal vibration width in Å. If T_factor = 'B', then it is mathmatically related to u by `B = 8pi*square(u)`. Depending on the data source of your bulk file, the DWF variable can either be 'B' or 'u'. The symbol 'B' is very commonly used in the community of crystallography, while surface scientists prefer to use the symbol 'u' instead. The 'B' will be internally converted to 'u' for DWF calculation.
+If you have bulk file in the right format (refer to bulk file format for details), then you can take advantage of the util function add_atom_in_slab to add all containing atoms in the file to an initialized Slab.
+```python
+import models.structure_tools.sxrd_dafy as model
+from models.structure_tools import tool_box
+bulk = model.Slab(T_factor='u')#doublecheck is it a 'u' or a 'B'.
+tool_box.add_atom_in_slab(bulk,'/Users/canrong/apps/DaFy/util/batchfile/hematite_rcut/bulk.str')
