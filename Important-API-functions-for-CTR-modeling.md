@@ -60,7 +60,7 @@ if True in list(condition_used_ctr):
     f_ = sample.calc_f_all(h_, k_, x_)
     F_ = abs(f_*f_)
 ```
-Besides the CTR structure factor, the calculation of RAXS structure factor is also implemented using f_calc_raxs_all(h,k,l,E,tag). To run this function, you need to provide two extra arguments, E is the energy in eV and tag is a tag label of integer (>=100). The tag label is used to distinguish the CTR data (tag label from 1 to 99) and RAXS data (tag label from 100 on). This standard will cause no problem unless you have more than 99 CTR datasets. NO WAY!
+Besides the CTR structure factor, the calculation of RAXS structure factor is also implemented using f_calc_raxs_all(h,k,l,E,tag). To run this function, you need to provide two extra arguments, E, which is the energy variables in eV, and tag, which is a tag label of integer (>=100). The tag label is used to distinguish the CTR data (tag label from 1 to 99) from the RAXS data (tag label from 100 on). This standard will cause no problem unless you have more than 99 CTR datasets. NO WAY!
 ```python
 condition_raxs = data.ctr_data_all[:,-1]>=100
 condition_used_raxs = data.binary_comparison_and(data_use_array, condition_raxs)
