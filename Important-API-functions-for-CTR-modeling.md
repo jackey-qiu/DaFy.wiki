@@ -37,4 +37,22 @@ tool_box.add_atom_in_slab(surface_1, '/Users/canrong/apps/DaFy/util/batchfile/he
 sorbate_instance_1 = sorbate_tool.Tetrahedra.build_instance(substrate_domain = surface_1,anchored_ids={'attach_atm_ids': ['O1_1_0', 'O1_3_0'], 'offset': [None, None], 'anchor_ref': 'Fe1_4_0', 'anchor_offset': None},binding_mode = {'mode': 'BD'},structure_pars_dict={'top_angle_offset': 0.0, 'angle_offset': [0, 0], 'phi': 0.0, 'edge_offset': [0, 0]},anchor_id = 'As1',ids = ['As1', 'O1', 'O2'], els = ['As', 'O', 'O'], lat_pars = [5.038, 5.434, 7.3707, 90, 90, 90], T=None, T_INV = None)
 domain_sorbate_1 = sorbate_instance_1.domain#The slab object for the sorbate motif
 ```
-
+### Sample
+Sample is a class object that wrap all slab objects together to build a CTR structure model. To achieve the solution to deal with multi-domain structure model, the value of class argument `slabs` will take a python dictionary data structure. The value for each item is another dictionary of 5 items, including slab (the surface slab which the sorbate will associate with), sorbate (the sorbate slab), wt (normalized domain weight), sorbate_sym (the surface symmetry of sorbate motif), and layered_water (the layering water object). See the following example.
+```python
+surface_parms = {'delta1': 0.0, 'delta2': 0.1391}
+domains = {}
+for i in range(num_surface_slabs):
+    domains['domain{}'.format(i+1)] = {}
+    domains['domain{}'.format(i+1)]['slab'] = globals()['surface_{}'.format(i+1)]
+    domains['domain{}'.format(i+1)]['sorbate'] = [globals()['domain_sorbate_{}'.format(j+1)] for j in range(num_sorbate_slabs)]
+    domains['domain{}'.format(i+1)]['wt'] = getattr(globals()['rgh_wt'],'wt_domain{}'.format(i+1))
+    domains['domain{}'.format(i+1)]['sorbate_sym'] = globals()['sorbate_syms_{}'.format(i+1)]
+    domains['domain{}'.format(i+1)]['layered_water'] = rgh_lw
+sample = model.Sample(inst = inst, bulk_slab = bulk, slabs = domains, unit_cell = unitcell, surface_parms = surface_parms)
+setattr(sample, 'rgh_raxs', rgh_raxs)
+setattr(sample, 'E0', E0)
+setattr(sample, 'f1f2', F1F2)
+setattr(sample, 'res_el', RAXS_EL)
+setattr(sample, 'mode', RAXS_FIT_MODE)
+```
