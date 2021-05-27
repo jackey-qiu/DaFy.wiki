@@ -50,9 +50,4 @@ for i in range(num_surface_slabs):
     domains['domain{}'.format(i+1)]['sorbate_sym'] = globals()['sorbate_syms_{}'.format(i+1)]
     domains['domain{}'.format(i+1)]['layered_water'] = rgh_lw
 sample = model.Sample(inst = inst, bulk_slab = bulk, slabs = domains, unit_cell = unitcell, surface_parms = surface_parms)
-setattr(sample, 'rgh_raxs', rgh_raxs)
-setattr(sample, 'E0', E0)
-setattr(sample, 'f1f2', F1F2)
-setattr(sample, 'res_el', RAXS_EL)
-setattr(sample, 'mode', RAXS_FIT_MODE)
 ```
