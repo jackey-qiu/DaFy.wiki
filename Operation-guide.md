@@ -76,11 +76,11 @@ When dealing with CTR/RAXR data, you stick to the data format as follows:
 1.  BL and dL are two values for roughness calculation, of which BL represents smallest Bragg peak L along one rod, dL represents L interval spacing between two adjacent Bragg peak.
 
 If the data you want to load is not in CTR format, to make successful loading, assure:
-1. > your data file has 8 columns
-1. > columns are space-separated (or tab-separated)
-1. > you can add comment lines heading with "#"
-1. > if your data has <8 columns, then fill the unused columns with 0
-1. > to assess your data column, you should use the naming rule described above, although the real meaning of each column, eg x column, could be arbitrary depending on your data. For example, if you put frequency values to the first column(x column), then to access this column, you use data.x to achieve the frequency values.
+> 1. your data file has 8 columns
+> 1. columns are space-separated (or tab-separated)
+> 1. you can add comment lines heading with "#"
+> 1. if your data has <8 columns, then fill the unused columns with 0
+> 1. to assess your data column, you should use the naming rule described above, although the real meaning of each column, eg x column, could be arbitrary depending on your data. For example, if you put frequency values to the first column(x column), then to access this column, you use data.x to achieve the frequency values.
 
 Data file of 8 columns should be enough to cover many different data format situations. You can freely format your datafile, as long as you remember which column corresponds to what and how to extract them from a data instance. If you fill, for example, frequency data in first column, then to extract them using `data.x`. If you do it differently by filling the frequency data in 8th column, the to extract them using `data.extra_data[‘dL’]`, which has no literal connection with the name “dL” to the meaning of your values (frequency). If you know the naming rule for a data instance, you should know how to extract the data column you would like to use in your model script. 
 ### Script module
