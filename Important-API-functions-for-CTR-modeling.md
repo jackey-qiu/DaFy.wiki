@@ -26,3 +26,5 @@ import models.structure_tools.sxrd_dafy as model
 from models.structure_tools import tool_box
 bulk = model.Slab(T_factor='u')#doublecheck is it a 'u' or a 'B'.
 tool_box.add_atom_in_slab(bulk,'/Users/canrong/apps/DaFy/util/batchfile/hematite_rcut/bulk.str')
+```
+As described in [CTR conceptual model](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model), you will need to define Slab instance for bulk, surface and sorbate seperately.
