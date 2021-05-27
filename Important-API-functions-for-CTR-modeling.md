@@ -27,4 +27,4 @@ from models.structure_tools import tool_box
 bulk = model.Slab(T_factor='u')#doublecheck is it a 'u' or a 'B'.
 tool_box.add_atom_in_slab(bulk,'/Users/canrong/apps/DaFy/util/batchfile/hematite_rcut/bulk.str')
 ```
-As described in [CTR conceptual model](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model), you will need to define Slab instance for bulk, surface and sorbate seperately.
+As described in [CTR conceptual model](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model), you will need to define Slab instance for bulk, surface and sorbate seperately. It is staightforward to define Slab for bulk and surface slabs, if you have bulk and surface files ready. Just follow the example above. To define an Slab for a sorbate motif is more tricky, but there are a lot of API functions to help you with that. Refer to for a variety of predefined structural motifs.
