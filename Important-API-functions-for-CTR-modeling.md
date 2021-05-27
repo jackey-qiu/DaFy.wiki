@@ -51,3 +51,12 @@ for i in range(num_surface_slabs):
     domains['domain{}'.format(i+1)]['layered_water'] = rgh_lw
 sample = model.Sample(inst = inst, bulk_slab = bulk, slabs = domains, unit_cell = unitcell, surface_parms = surface_parms)
 ```
+With a sample defined in this way, we can calculate the structue factor using function `f_calc_all(h,k,l)`. To execute this function, you need to extract h, k, l as `numpy.array` format from the data instance.
+```python
+condition_ctr = data.ctr_data_all[:,-1]<100
+condition_used_ctr = data.binary_comparison_and(data_use_array, condition_ctr)
+if True in list(condition_used_ctr):
+    h_, k_, x_,LB_,dL_ = data.ctr_data_all[condition_used_ctr][:,0], data.ctr_data_all[condition_used_ctr][:,1], data.ctr_data_all[condition_used_ctr][:,2],data.ctr_data_all[condition_used_ctr][:,4],data.ctr_data_all[condition_used_ctr][:,5]
+    f_ = sample.calc_f_all(h_, k_, x_)
+    F_ = abs(f_*f_)#either f_*f_ for intensity or f_ only structure factor
+```
