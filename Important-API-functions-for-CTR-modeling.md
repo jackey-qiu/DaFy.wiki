@@ -51,12 +51,21 @@ for i in range(num_surface_slabs):
     domains['domain{}'.format(i+1)]['layered_water'] = rgh_lw
 sample = model.Sample(inst = inst, bulk_slab = bulk, slabs = domains, unit_cell = unitcell, surface_parms = surface_parms)
 ```
-With a sample defined in this way, we can calculate the structue factor using function `f_calc_all(h,k,l)`. To execute this function, you need to extract h, k, l as `numpy.array` format from the data instance.
+With a sample defined in this way, we can calculate the CTR structue factor using function `f_calc_all(h,k,l)`. To execute this function, you need to extract h, k, l as `numpy.array` format from the data instance.
 ```python
 condition_ctr = data.ctr_data_all[:,-1]<100
 condition_used_ctr = data.binary_comparison_and(data_use_array, condition_ctr)
 if True in list(condition_used_ctr):
     h_, k_, x_,LB_,dL_ = data.ctr_data_all[condition_used_ctr][:,0], data.ctr_data_all[condition_used_ctr][:,1], data.ctr_data_all[condition_used_ctr][:,2],data.ctr_data_all[condition_used_ctr][:,4],data.ctr_data_all[condition_used_ctr][:,5]
     f_ = sample.calc_f_all(h_, k_, x_)
-    F_ = abs(f_*f_)#either f_*f_ for intensity or f_ only structure factor
+    F_ = abs(f_*f_)
+```
+Besides the CTR structure factor, the calculation of RAXS structure factor is also implemented using f_calc_raxs_all(h,k,l,E,tag). To run this function, you need to provide two extra arguments, E is the energy in eV and tag is a tag label of integer (>=100). The tag label is used to distinguish the CTR data (tag label from 1 to 99) and RAXS data (tag label from 100 on). This standard will cause no problem unless you have more than 99 CTR datasets. NO WAY!
+```python
+condition_raxs = data.ctr_data_all[:,-1]>=100
+condition_used_raxs = data.binary_comparison_and(data_use_array, condition_raxs)
+if True in list(condition_used_raxs):
+    h_, k_, E_, l_, LB_,dL_, tag = data.ctr_data_all[condition_used_raxs][:,0], data.ctr_data_all[condition_used_raxs][:,1], data.ctr_data_all[condition_used_raxs][:,2],data.ctr_data_all[condition_used_raxs][:,3], data.ctr_data_all[condition_used_raxs][:,4],data.ctr_data_all[condition_used_raxs][:,5], data.ctr_data_all[condition_used_raxs][:,-1]-100
+    f_ = sample.calc_f_all_RAXS(h_, k_, l_, E_,tag)
+    F_ = abs(f_*f_)
 ```
