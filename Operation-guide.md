@@ -90,12 +90,16 @@ Defining fit parameters is an indispensable part of setting up a model. It is ex
 `self.attr1 = 1`
 At the same time, I also define the associated set function for this attribute (you can also use the decorator `@property` for the same purpose).
 
->   `	def setattr1(self, val): `
->  	    `self.attr1 = val`
+```python
+def setattr1(self, val): 
+    self.attr1 = val
+```
 
 With these steps, you have already defined a fit parameter and its set function. In the parameter table (Fig. 2, bottom right), you can filled one row of the first column with the set function name, i.e `obj1.setattr1`, then the program knows you want to fit the attribute `attr1` living in the name space of `obj1`. Besides this way, there is a built-in class object (`UserVars`) you can import to quickly set up a fit parameter. In your script, you can simply import it through `from models.utils import UserVars`. Then the same work shown above can be done in a much more concise and easier way: 
 
->   `obj1 = UserVars()`
->  `obj1.new_var(“attr1”,1)`
+```python
+obj1 = UserVars()
+obj1.new_var(“attr1”,1)
+```
 
 In summary, you can create your fit parameters through defining the attribute of any class object along with its set function or using built-in class object (`UserVars`). Both ways could be helpful in different situations. 
