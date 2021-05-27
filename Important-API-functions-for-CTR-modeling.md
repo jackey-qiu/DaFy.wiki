@@ -27,4 +27,14 @@ from models.structure_tools import tool_box
 bulk = model.Slab(T_factor='u')#doublecheck is it a 'u' or a 'B'.
 tool_box.add_atom_in_slab(bulk,'/Users/canrong/apps/DaFy/util/batchfile/hematite_rcut/bulk.str')
 ```
-As described in [CTR conceptual model](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model), you will need to define Slab instance for bulk, surface and sorbate seperately. It is staightforward to define Slab for bulk and surface slabs, if you have bulk and surface files ready. Just follow the example above. To define an Slab for a sorbate motif is more tricky, but there are a lot of API functions to help you with that. Refer to for a variety of predefined structural motifs.
+As described in [CTR conceptual model](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model), you will need to define Slab instance for bulk, surface and sorbate seperately. It is staightforward to define Slab for bulk and surface slabs, if you have bulk and surface files ready. Just follow the example above. To define an Slab for a sorbate motif is more tricky, but there are a lot of API functions to help you with that. Refer to the section [script generator GUI](https://github.com/jackey-qiu/DaFy/wiki/Model-script-generator) for a variety of predefined structural motifs. In the process of model script generating wizard, the hard work is already done for you. The following snippet just give you some sense of how to build a sorbate Slab using one of the API class object (Tetrahedra motif in this case).
+```python
+import models.structure_tools.sxrd_dafy as model
+from models.structure_tools import sorbate_tool_beta as sorbate_tool
+from models.structure_tools import tool_box
+surface_1 = model.Slab(c = 1.0)
+tool_box.add_atom_in_slab(surface_1, '/Users/canrong/apps/DaFy/util/batchfile/hematite_rcut/half_layer2.str')
+sorbate_instance_1 = sorbate_tool.Tetrahedra.build_instance(substrate_domain = surface_1,anchored_ids={'attach_atm_ids': ['O1_1_0', 'O1_3_0'], 'offset': [None, None], 'anchor_ref': 'Fe1_4_0', 'anchor_offset': None},binding_mode = {'mode': 'BD'},structure_pars_dict={'top_angle_offset': 0.0, 'angle_offset': [0, 0], 'phi': 0.0, 'edge_offset': [0, 0]},anchor_id = 'As1',ids = ['As1', 'O1', 'O2'], els = ['As', 'O', 'O'], lat_pars = [5.038, 5.434, 7.3707, 90, 90, 90], T=None, T_INV = None)
+domain_sorbate_1 = sorbate_instance_1.domain#The slab object for the sorbate motif
+```
+
