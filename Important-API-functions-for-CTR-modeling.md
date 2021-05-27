@@ -37,6 +37,21 @@ tool_box.add_atom_in_slab(surface_1, '/Users/canrong/apps/DaFy/util/batchfile/he
 sorbate_instance_1 = sorbate_tool.Tetrahedra.build_instance(substrate_domain = surface_1,anchored_ids={'attach_atm_ids': ['O1_1_0', 'O1_3_0'], 'offset': [None, None], 'anchor_ref': 'Fe1_4_0', 'anchor_offset': None},binding_mode = {'mode': 'BD'},structure_pars_dict={'top_angle_offset': 0.0, 'angle_offset': [0, 0], 'phi': 0.0, 'edge_offset': [0, 0]},anchor_id = 'As1',ids = ['As1', 'O1', 'O2'], els = ['As', 'O', 'O'], lat_pars = [5.038, 5.434, 7.3707, 90, 90, 90], T=None, T_INV = None)
 domain_sorbate_1 = sorbate_instance_1.domain#The slab object for the sorbate motif
 ```
+### AtomGroup
+AtomGroup makes it possible to group multiple atoms (from the same or different slabs) together in a way that can be defined. Quit often, it is reasonable to group atoms together in CTR fitting process. For example, atoms on the same atomic layer should move together in the vertical direction with a same occupancy. Depending on the intrinsic substrate surface symmetry, the layer atoms may move in the opposite direction along either x or y axis (e.g glide plane symmetry). To define the atomic movement in a symmetrical way, you just need to provide the associated symmetry matrix (a list of 9 values, will be reshapped to 3by3 matrix). This is very cumbersome work could be easily done as described in the script generator wizard. See the following example.
+```python
+atm_gp_L1 = model.AtomGroup(instance_name = 'atm_gp_L1')
+atm_gp_L1.add_atom(surface_1,'O1_2_0',matrix=[1, 0, 0, 0, 1, 0, 0, 0, 1])
+atm_gp_L1.add_atom(surface_1,'O1_1_0',matrix=[-1, 0, 0, 0, 1, 0, 0, 0, 1])
+atm_gp_L2 = model.AtomGroup(instance_name = 'atm_gp_L2')
+atm_gp_L2.add_atom(surface_1,'O1_4_0',matrix=[1, 0, 0, 0, 1, 0, 0, 0, 1])
+atm_gp_L2.add_atom(surface_1,'O1_3_0',matrix=[-1, 0, 0, 0, 1, 0, 0, 0, 1])
+atm_gp_L3 = model.AtomGroup(instance_name = 'atm_gp_L3')
+atm_gp_L3.add_atom(surface_1,'Fe1_6_0',matrix=[1, 0, 0, 0, 1, 0, 0, 0, 1])
+atm_gp_L3.add_atom(surface_1,'Fe1_4_0',matrix=[-1, 0, 0, 0, 1, 0, 0, 0, 1])
+#/atmgroup/end#
+
+```
 ### Sample
 Sample is a class object that wrap all slab objects together to build a CTR structure model. To achieve the solution to deal with multi-domain structure model, the value of class argument `slabs` will take a python dictionary data structure. The value for each item is another dictionary of 5 items, including slab (the surface slab which the sorbate will associate with), sorbate (the sorbate slab), wt (normalized domain weight), sorbate_sym (the surface symmetry of sorbate motif), and layered_water (the layering water object). See the following example.
 ```python
