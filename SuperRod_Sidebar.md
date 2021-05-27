@@ -4,7 +4,7 @@
 * ### [**Benchmark features**](https://github.com/jackey-qiu/DaFy/wiki/Benchmark-features)
 * ### [**Installation guide**](https://github.com/jackey-qiu/DaFy/wiki/Installation-setup-guide)
 * ### [**Operation guide**](https://github.com/jackey-qiu/DaFy/wiki/Operation-guide)
-### [Logic flow map of SuPerRod](https://github.com/jackey-qiu/DaFy/wiki/Logic-flow-map)
+* ### [Logic flow map of SuPerRod](https://github.com/jackey-qiu/DaFy/wiki/Logic-flow-map)
 * ### [**CTR conceptual model**](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model)
 * ### [**Set up model from scratch**](https://github.com/jackey-qiu/DaFy/wiki/Setup-a-model-from-scratch)
    * ### [**Model script generator**](https://github.com/jackey-qiu/DaFy/wiki/Model-script-generator)
