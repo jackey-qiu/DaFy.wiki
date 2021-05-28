@@ -12,5 +12,3 @@
         * **first_peak_height**: The relative height of the anchor atom with respect to the attach atom (attach_atm_ids).
         * **inter_peak_spacing**: spacing between the nearest adjacent Gaussin atoms
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
