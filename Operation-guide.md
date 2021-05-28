@@ -52,7 +52,7 @@ The Graphic Frame contains a tab Widget, which consist of Data widget, FOM widge
 ### Code Frame
 
 ![code](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/script_frame.png)
-Figure 5. Layout of each constituent tabWidget in code frame.
+Figure 5. Layout of tabWidget in code frame (top) and the wizard dialog to set up CTR model (bottom left and bottom right).
 ***
 Code Frame is the place where you display, modify your script. The main widget here is a plaintext editor, which has been styled to highlight Python key words. It should be noted that you cannot mix-use tab-space and normal space in the editor, otherwise error will be prompted. Therefore, you should always use normal space for indentation. The script will be compiled upon model simulation through “exec script_string”. After compiling, the variables and functions will be stored in the name space of model.script_module, which is defined in the main GUI frame class. I will elaborate below the guides to setup the script for model fitting.
 Click the button GenerateScript to open up a dialog, where you can set up your model in no time. Read [Model-script-generator](https://github.com/jackey-qiu/DaFy/wiki/Model-script-generator)for more details about how to set up your model with this dialog wizard.
