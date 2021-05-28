@@ -18,8 +18,6 @@
         * **dr1, dr2, dr3**: defining the offsets (in Å) of three M-O bonds(O from substrate surface).
         * **angle_offset**: angle offset in degreee (list of two items) to apply extra bond length offset to two foriegn coordinated atoms.
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
 
    * **TD_CASE_OH**: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). Refer to case of TD_CASE_TP for how to compute the dummpy point.
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
@@ -34,8 +32,6 @@
         * **mirror**: bool, define the handedness of the sorbate atom. If sorbate atom is burried in the substrate, then you should set mirror to the other bool value.
         * **dr1,dr2,dr3**: edge offset of three M-O bonds (O is one of the foreign coordinated atoms).
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
 
    * **OS_CASE_OH**: outer-sphere binding mode (no coordinated atoms are provided by substrate surface atoms). 
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
@@ -53,5 +49,3 @@
         * **rotation_y**: rotation angle along y axis (b basis vector)
         * **rotation_z**: rotation angle along z axis (c basis vector)
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
