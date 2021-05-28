@@ -1,6 +1,6 @@
 Here I will give a list of important API functions frequently used in CTR modeling to help you better understand your model script.
 ### UnitCell
-UnitCell is a class object defined in the module file sxrd_dafy.py, which is located at DaFy/models/structure_tools. It is used to create a unitcell object responsible for q calculation for any (H,K,L).
+UnitCell is a class object defined in the module file sxrd_dafy.py, which is located at DaFy/models/structure_tools. It is used to create a unitcell object responsible for q calculation for any (H,K,L). With unitcell instance, you can easily transform fractional coordinates to Cartesian coordinates.
 Example to use it
 ```python
 import models.structure_tools.sxrd_dafy as model
@@ -9,6 +9,9 @@ unitcell = model.UnitCell(*lat_pars)
 h, k, l = [0,0,0],[0,0,0],[0.1,0.2,0.3]
 unitcell.abs_hkl(h, k, l)#This is equal to the inverse lattice spacing 1/d_hkl
 q_par,q_ver = unitcell.q_par_q_ver(h, k, l) #calculate the q vector in horizontal direction and vertical direction
+pt_fr = np.array([0.2,0.1,0.5])#coordinates in fractional unit in lattice coordinate system
+pt_cat = np.dot(unitcell.lattice.RealTM, pt_fr)#coordinates in Cartesian system
+pt_fr == np.dot(unitcell.lattice.RealTMInv,pt_cat)#True
 ```
 ### Slab
 Slab is an important class object to build CTR structure model, including bulk slab, surface slab and sorbate slab. This class instance stores the information of atoms in one unitcell. This class object is also defined in the module file sxrd_dafy.py. 
