@@ -18,8 +18,6 @@
         * **edge_offset**: list of two items defining the offset (in Å) of two M-O bonds(O from substrate surface).
         * **angle_offset**: angle offset in degreee (list of two items) to apply extra bond length offset to two foriegn coordinated atoms.
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
 
    * **TD_CASE_TH**: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). Refer to case of TD_CASE_TP for how to compute the dummpy point.
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
@@ -35,8 +33,6 @@
         * **center_offset**: moving the sorbate atom away from its ideally calculated positino along the axis formed by the tetrahedra center and the foriegn coordinated atom by this center_offset (Å). The effect is either pushing the sorbate atom down or pulling it up.
         * **edge_offset**: instead of moving sorbate atom, here move the foreign coordinated atom along the same axis.
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
 
    * **OS_CASE_TH**: outer-sphere binding mode (no coordinated atoms are provided by substrate surface atoms). 
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
@@ -54,5 +50,3 @@
         * **rotation_y**: rotation angle along y axis (b basis vector)
         * **rotation_z**: rotation angle along z axis (c basis vector)
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
