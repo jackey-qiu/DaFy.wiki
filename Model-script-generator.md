@@ -2,7 +2,7 @@ To build a CTR model, you need to formulate the model script module, which is th
 Before going, you should have the bulk file and the surface files ready.
 
 #### What is bulk file? Bulk file an ascii file containing information of all atoms in one bulk unit cell.
-* This is an ascii file of 8 columns, values are comma seperated. From 1st to 8th columns are atom ids, atom elements, fractional **x** coordinate, fractional **y** coordinate, fractional **z** coordinate, Debye Waller factor, occupancy, multiplication factor (not used in model).
+* This is an ascii file of 8 columns, values are comma seperated. From 1st to 8th columns are atom ids, atom elements, fractional **x** coordinate, fractional **y** coordinate, fractional **z** coordinate, Debye Waller factor (u or B), occupancy, multiplication factor (not used in model).
 * Atom ids should be uniquely defined, duplicated atom ids are not acceptable.
 * Note the coordinates of atoms is determined based on one unit cell with an origin at (0,0,0). You should not include translational symmetry copies of one atom. For example atom at (1.5,0.5,0.5) is a symmetry copy of (0.5,0.5,0.5). 
 * Although you can list atoms in any order, it is recommended to list atoms according to fractional z then to fractional x then to fractional y. The atom ids are recommended to be named in such a way that you can easily tell which layer this atom is from. For example, 'Fe1_1' and 'Fe2_1' are ids for two Fe atoms sitting at Layer 1.
@@ -29,6 +29,7 @@ On the top of the poped dialog, most information blocks are straighforward.
 * Lattice parameters: give the lattice parameters in a square bracket. eg [1,1,1,90,90,90] corresponding to [a,b,c,alpha,beta,gamma]
 * Surface offset: the correction factors for x and y coordinates if the basis vector c is not defined such that it go through one lattice point. The result is that the arbitrary define c vector is not a space-filling vector, we need extra two correction factors in the calculation of momentum transfer Q in the defined surface coordinate system. Refer to [Trainor et al_2002](https://onlinelibrary.wiley.com/doi/abs/10.1107/S0021889802013985) for details. If you choose the unit cell in a traditinal way that features space-filling in all directions, then this offset will be 0 in a format of `{'delta1': 0.0, 'delta2': 0.0}`.
 * Energy: give the X-ray energy in keV you used for collecting CTR data
+* T_factor: tag label to specify the type of DWF parameter, either 'u' or 'B'.
 ## RAXS information
 If you are not familiar with RAXS technique, refer to this paper [Parks_Fenter_2002](https://onlinelibrary.wiley.com/doi/abs/10.1107/S0021889806053131) for details.
 * RAXS_el: give the resonant element
