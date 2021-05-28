@@ -40,7 +40,7 @@ Dataframe contains one tabWidget, which consist of a Navigator widget, Data widg
 ### Graphic Frame
 
 ![graphic_frame](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/graphic_frame.png)
-Figure 4. Layout of each constituent tabWidget in the GraphicFrame, including Data widget(top left), FOM widget (top right), Pars widget (middle left), EDP widget (middle right) and MSV widget (bottom). 
+Figure 4. Layout of each constituent tabWidget in the GraphicFrame, including Data widget(top), FOM widget (Not shown), Pars widget (not shown), EDP widget (bottom right) and MSV widget (bottom left). 
 
 The Graphic Frame contains a tab Widget, which consist of Data widget, FOM widget, Pars widget, FOM scan widget and MSV widget. 
 * 	Data widget: display the data profiles (only used datasets) with filled circle symbols, simulated profiles in solid red lines (color can be changed), and calculated profiles for unrelaxed structure (for CTR data only).The figure layout will be expanded accordingly when more datasets are loaded. 
