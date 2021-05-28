@@ -18,8 +18,6 @@
         * **edge_offset**: list of two items (δ1 and δ2 shown in the figure above) defining the offset (in Å) of one A-O (O from substrate surface) and one A-O (O is the foriegn coordinated atom).
         * **angle_offset**: angle offset in degreee (θ shown in the figure above, can be negative or positive number)to define the position of foriegn coordinated atom.
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
 
    * **TD_CASE_TP**: tridentate binding mode (all three coordinated atoms are provided by substrate surface atoms). The given three coordinates will not form an equilateral triangle. To make a dummpy equilateral triangular base for the pyramid construction, we stick to the scheme shown in the following figure to calculate the dummpy point. Note in the following figure the geometry solution is for octahedra motif. However, the way to calculate the dummpy point is also fit in this case. Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
    * ![TD_mode](https://github.com/jackey-qiu/DaFy/blob/master/Doc/tutorial/imgs/TD_mode.png)
@@ -37,8 +35,6 @@
         * **mirror**: bool, define the handedness of the sorbate atom. If sorbate atom is burried in the substrate, then you should set mirror to the other bool value.
         * **top_angle**: same definition as above.
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
    * **OS_CASE_TP**: outer-sphere binding mode (no coordinated atoms are provided by substrate surface atoms). Pick the right item in the two comboBox (Motif type and predefined subMotifs) in the sorbate tab, then click the button [Extract settings]. A tableview will show up underneath with initialized values. You should modify these init values accordingly.
         * **sorbate**: sorbate index, same definition as in BD_CASE_TP
         * **motif**: always OS_CASE_TP
@@ -56,5 +52,3 @@
         * **rotation_y**: rotation angle along y axis (b basis vector)
         * **rotation_z**: rotation angle along z axis (c basis vector)
         * **lat_pars**: lattice parameters you already defined above.
-        * **T**:Transformation matrix to map a non-tetragonal non-orthohombic coordinate system to a cartesian system, since all geometry manipulation is performed based on cartesian system. 
-        * **T_inv**: this is just inverse of T described above.
