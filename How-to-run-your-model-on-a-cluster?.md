@@ -113,8 +113,8 @@ for each_file in obtain_rod_files(folder_holding_model_files):
         print("Start the fit...")
         solver.StartFit()
 ``` 
-You will need to uncomment the first five commented lines. And the folder where you save your to-run model files. Also the population size and generation size can be change in the `solver_settings`.
-This python script file should be placed in the folder of 'DaFy/projects/superrod'.
+You will need to uncomment the first five commented lines and change the folder where you save your to-run model files. Also the population size and generation size can be change in the `solver_settings`.
+This python script file should be placed under the folder 'DaFy/projects/superrod'.
 The associated pbs code for job submission is as follows.
 ```bash
 #!/bin/bash
