@@ -1,5 +1,5 @@
 ### What is DaFy?
-**DaFy**, short for Data Analysis Factory, is a software package that contains a bunch of PyQt5 based Python GUI applications for processing synchrotron X-ray data.
+**DaFy**, short for Data Analysis Factory, is a software package that contains a bunch of PyQt5 based GUI applications for processing synchrotron X-ray data.
 ### Short introduction of constituent APPs in DaFy
 At this stage, the detailed tutorial for operation of the software is only available for SuPerRod (check the links in the sidebar). The tutorial docs for the other APPs will be released in the future. 
 * **UB Mate**:APP to display the geometrical relationship between CTRs and Ewarld sphere in reciprocal space to gain pictorial view of conditions for collecting surface X-ray diffraction data.
