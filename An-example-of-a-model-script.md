@@ -1,4 +1,4 @@
-Here is one example of a completed model script, which is generated from the script generating wizard mentioned above. The script is tagged using html-like tags for code block modification as well as a better clarity to read.
+Here is one example of a completed model script, which is generated from the script generating wizard mentioned above. The script is tagged using specially designed tags for code block modification as well as a better clarity to read.
 ```python
 import os
 import models.structure_tools.sxrd_dafy as model
