@@ -1,4 +1,4 @@
 If you solve your CTR model using SuPerRod, please make the acknowlegement in your paper. The credits should ofcause go to GenX first (https://doi.org/10.1107/S0021889807045086), since SuPodRod is built using the differential evolution fit engine hardcoded in GenX and many ideas originally from GenX have been inherited in SuPerRod. I will appreciate it if you can refer to this software project in your paper as well to make a larger exposure of this nice tool to CTR community for making good science.
 To combine these, you can phrase the acknowlegement something like this: 
 
-**__The CTR modeling is performed using SuPerRod (https://github.com/jackey-qiu/DaFy), an open-source software adapted from GenX (Björck and Andersson, 2007).__**
+**__"The CTR modeling is performed using SuPerRod (https://github.com/jackey-qiu/DaFy), an open-source software adapted from GenX (Björck and Andersson, 2007)."__**
