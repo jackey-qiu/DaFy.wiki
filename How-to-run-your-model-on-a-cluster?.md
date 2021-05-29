@@ -1,4 +1,4 @@
-With the distributed computing Python package Ray, we can deploy SuPerRod to a cluster system to live up the full performance of available computation resource. You don't need any modification to the original scripts. All you need is to write a head python script to start your model run, since you will not be allowed to submit a job that opens up a GUI frame when running on a cluster system.
+With the distributed computing Python package Ray, we can deploy SuPerRod to a cluster system to live up the full performance of available computation resource. You don't need any modification to the original scripts. All you need is to write a head python script to start your model run, since you will not be allowed to submit a job that opens up a GUI frame when running jobs on a cluster system.
 The head python script has been finished and ready to use. I tested this script on our university HPC system (slurm workload manager system).
 The following is the full python script ready to use.
 ```python
