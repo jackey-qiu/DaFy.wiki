@@ -6,7 +6,7 @@ At this stage, the detailed tutorial for operation of the software is only avail
 * **XRV**: APP to perforom Bragg's peak fitting of 2-D detector frames. Changes of lattice parameter (strain change and film thickness) as a function of applied potential will be achieved. Applied in electrochemistry experiments.
 * **CTR**: APP to perform background subtraction of CTR data with preimplemented dataformats for 13IDC beamline of APS, P23 beamline of DESY.
 * **SuPerRod**: APP to build/fit CTR data.
-* **DataViewer**: APP to generate high quality XRV/CTR data.
+* **DataViewer**: APP to generate high quality XRV/CTR figures.
 * **PXRD**: APP to process powder XRD data.
 ***
 
