@@ -12,3 +12,4 @@
    * ### [Example model script](https://github.com/jackey-qiu/DaFy/wiki/An-example-of-a-model-script)
 * ### [**Differential evolution**](https://github.com/jackey-qiu/DaFy/wiki/Differential-evolution)
 * ### [**Bond valence constraint**](https://github.com/jackey-qiu/DaFy/wiki/Bond-valence-constraint)
+* ### [**How to acknowledge?**](https://github.com/jackey-qiu/DaFy/wiki/How-to-acknowledge%3F)
