@@ -1,19 +1,21 @@
 Install Python 3 (at least>3.5, 3.7 is the best) first.
 Install following Python Site-packages:
 1. PyQt5: GUI package
-2. pyqtgraph: GUI package for graphing
-3. qdarkstyle: GUI decoration tool
-4. pyopengl:3D molecular rendering engine
-5. numba: performance boost
-6. numpy
-7. matplotlib
-8. scipy
-9. pandas
-10. nexusformat
-11. PyMca5(warning: Seems it is incompatible with Python 3.8)
-12. wxPython (required due to some legacy import statements in GenX modules)
-This is an incomplete list of dependent Python packages. If some required package is missing, you should just install it as well.
-13. Ray: distributed computation framework.
+1. pyqtgraph: GUI package for graphing
+1. qdarkstyle: GUI decoration tool
+1. pyopengl:3D molecular rendering engine
+1. numba: performance boost
+1. periodictable: get atomic number of element for plotting ED profile
+1. numpy
+1. matplotlib
+1. scipy
+1. pandas
+1. nexusformat
+1. PyMca5(warning: Seems it is incompatible with Python 3.8)
+1. wxPython (required due to some legacy import statements in GenX modules)
+1. Ray: distributed computation framework.
+
+This maybe an incomplete list of dependent Python packages. If some required package is missing, you should just install it as well.
 
 I didn’t check the compatibility of these packages of different versions, but it should be safer to install the newest version to avoid compatibility issue. One combination that is working on win32 system may fail on Linux system. You need to try this out by yourself.
 
