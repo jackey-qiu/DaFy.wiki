@@ -10,6 +10,7 @@
    * ### [**Model script generator**](https://github.com/jackey-qiu/DaFy/wiki/Model-script-generator)
    * ### [API functions for CTR](https://github.com/jackey-qiu/DaFy/wiki/Important-API-functions-for-CTR-modeling)
    * ### [Example model script](https://github.com/jackey-qiu/DaFy/wiki/An-example-of-a-model-script)
+   * ### [Three example models](https://github.com/jackey-qiu/DaFy/wiki/Three-examples-of-CTR-models)
 * ### [**Run model on a cluster system**](https://github.com/jackey-qiu/DaFy/wiki/How-to-run-your-model-on-a-cluster%3F)
 * ### [**Differential evolution**](https://github.com/jackey-qiu/DaFy/wiki/Differential-evolution)
 * ### [**Bond valence constraint**](https://github.com/jackey-qiu/DaFy/wiki/Bond-valence-constraint)
