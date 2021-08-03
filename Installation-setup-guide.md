@@ -10,7 +10,7 @@ Install following Python Site-packages:
 1. matplotlib
 1. scipy
 1. pandas
-1. nexusformat
+1. nexusformat(version lower than 0.5.0, buggy with higher version)
 1. PyMca5(warning: Seems it is incompatible with Python 3.8)
 1. wxPython (required due to some legacy import statements in GenX modules)
 1. Ray: distributed computation framework.
