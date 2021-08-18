@@ -1,4 +1,4 @@
-# DaFy Tutorial
+# DaFy Tutorials
 ## 1. ubmate Tutorial
 ## [**ubmate**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial)
 ## 2. SuPerRod Tutorial
