@@ -38,13 +38,13 @@ The drawing can be oriented by mouse click + drag (holding the left key). You ca
 From this widget, you can locate the rod by specifing one Bragg peak and symbol for the rod. The Bragg Peak list is a complete list of all Bragg peaks that have been ordered according to the scattering intensity. Items in 'CTR list' comboBox list all rods. Each rod is represented by one Bragg peak sitting on the rod. For example, for rod 11L, it may be represented by (1,1,0).
 Once you have selected the rod you want to show. Click the button ExtracRod. The rod will be shown seperately to the right of RecSpaceViewer widget. Two radioButtons 'show selected rod' and 'show all rods' (by default) are two cases of how to show rods in the main RecSpaceViewer window. You can either show all rods or only the selected rod by cliking the associated radioButton. After this you can click PlotXRD button, to get a profile of Bragg peak intensity along the selected rod.If there are multiple structures that share the rod position (within 0.05 for H and K), a list of profiles representing different structures will be drawn.
 ### qCalculator
-
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/qCalculator.PNG)
 ### angCalculator
-
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/angCalculator.PNG)
 ### surfUnitCell
-
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/surfUnitCell.PNG)
 ### Diffractometer
-
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/diffractometer.PNG)
 
 
 
