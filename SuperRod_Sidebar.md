@@ -1,7 +1,7 @@
 # DaFy Tutorial
-1. ubmate Tutorial
+## 1. ubmate Tutorial
 ## [**ubmate**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial)
-1. SuPerRod Tutorial
+## 1. SuPerRod Tutorial
 * ### [**Motivation**](https://github.com/jackey-qiu/DaFy/wiki/Motivation)
 * ### [**Glimpse of SuPerRod**](https://github.com/jackey-qiu/DaFy/wiki/Glimpse-of-SuPerRod)
 * ### [**Benchmark features**](https://github.com/jackey-qiu/DaFy/wiki/Benchmark-features)
