@@ -1,7 +1,7 @@
 # ubMate guide
 ## How to run the GUI app?
 From a terminal cd to DaFy/projects/ubmate folder
-Then run the command '`python3 UBMate_GUI.py`', then wait for a few seconds you should see the GUI pop up. The GUI appears like this:
+Then run the command '`python3 UBMate_GUI.py`', after waiting for a few seconds you should see the GUI pop up like this:
 
 ![gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/full_scale_gui.PNG)
 ## What is the purpose of developing ubMate app?
