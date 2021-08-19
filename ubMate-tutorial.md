@@ -57,6 +57,7 @@ For a unique solution of motor angles, apply some constraints. Three nonequivale
 After specifing U matrix and angle calculation constraints, you can calculate angles from HKL index or calculate HKL index from angles.
 ### surfUnitCell
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/surfUnitCell.PNG)
+In this widget, you can generate a cif file / structure file with arbitrary lattice unit cell. A typical cif file from crystallograph database is based on traditional unit cell (not necessarily a primitive unitcell). When you work with a substrate that terminate differently than the traditional unit cell, it is more convenient to generate a new cif file with the associated termination plane. For example, traditional unit cell for Cu single crystal is a fcc hexagonal coordinate system. If you have a Cu single crystal with the terminated crystalline plane of (111) w.r.t the traditional fcc unit cell. 
 ### Diffractometer
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/diffractometer.PNG)
 
