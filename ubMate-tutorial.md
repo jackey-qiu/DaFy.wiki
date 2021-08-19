@@ -7,13 +7,13 @@ Then run the command '`python3 UBMate_GUI.py`', after waiting for a few seconds 
 ## What is the purpose of developing ubMate app?
 ubMate is a tool for different purposes, which are all based on the frame of reciprocal space. The motivation also counts on building a user-friendly GUI platform that help novices to envision the difficulties (potentially timid at first) in the surface X-ray diffraction technique. The following is a list of functionalities equipped with ubMate.
 1. Display geometrical relationship between crystal truncation rods and Ewarld sphere for one or multiple crystal systems. 
-1. Possible to extract a specific rod to explore all the Bragg reflections on the rod, especially useful for epitaxial grown substrate. The Bragg reflections of grown film material will sit on the associated rod of support substrate. See below for more details.
-1. q calculator could compute three components (qx, qy, qz) of a q vector specified in the form of HKL index.
-1. The surface diffraction ub matrix engine (based on You geometry, i.e. 4S+2D) could be used for angle calculations given the HKL index and a specific set of constraints. 
-1. You can simulate rotating sample along surface normal and tilting sample with respective to incidence beam. The Ewarld sphere and lattice pattern in reciprocal space will change accordingly.
-1. You can generate a new cif/structure file for any crystaline plane from tranditional cif file (always terminated at 001 plane). In the generated file, the unitcell vector will be such that the a_v and b_v lie on the specified crystalline plane, c_v is a lattice vector featuring space-filling. Generating arbitray surface unitcell is also possible. The underlying api functions are from Tom Trainor.
-1. Simulation of Bragg / rod reflection on a 2D detector, given the dimention of the detector as well as the distance from sample rotation center. The positions of reflections will update accordingly when you rotate/tilt the sample. It is also possible to show the position of all allowed Bragg reflections on the detector image assuming the sample is rotated by 360 degree along surface normal direction. This is useful for high energy x-ray scattering technique.
-1. Possible to show molecular structure in real space.
+1. Extract a specific rod to explore all the Bragg reflections on the rod, especially useful for epitaxial grown substrate. The Bragg reflections of grown film material will sit on the associated rod of support substrate. See below for more details.
+1. Compute three components (qx, qy, qz) of a q vector specified in the form of HKL index.
+1. Calculate diffractometer angles for a given HKL index and a specific set of constraints. 
+1. Simulate rotating sample along surface normal and tilting sample with respective to incidence beam. 
+1. Generate a new cif/structure file for any arbitray crystaline plane from tranditional cif file (always terminated at 001 plane). 
+1. Simulate Bragg / rod reflection on a 2D detector, given the dimention of the detector as well as the distance from sample rotation center. 
+1. Display molecular structure in real space.
 
 ## Operation guide for each tab widget in the controal panel
 ### Config
