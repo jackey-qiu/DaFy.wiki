@@ -5,7 +5,7 @@ Then run the command '`python3 UBMate_GUI.py`', after waiting for a few seconds 
 
 ![gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/full_scale_gui.PNG)
 ## What is the purpose of developing ubMate app?
-ubMate is a tool for different purposes, which are all based on the frame of reciprocal space. The motivation also counts on building a user-friendly GUI platform that help novices to envision the difficulties (potentially timid at first) in the surface X-ray diffraction technique. The following is a list to functionalities equipped with ubMate.
+ubMate is a tool for different purposes, which are all based on the frame of reciprocal space. The motivation also counts on building a user-friendly GUI platform that help novices to envision the difficulties (potentially timid at first) in the surface X-ray diffraction technique. The following is a list of functionalities equipped with ubMate.
 1. Display geometrical relationship between crystal truncation rods and Ewarld sphere for one or multiple crystal systems. 
 1. Possible to extract a specific rod to explore all the Bragg reflections on the rod, especially useful for epitaxial grown substrate. The Bragg reflections of grown film material will sit on the associated rod of support substrate. See below for more details.
 1. q calculator could compute three components (qx, qy, qz) of a q vector specified in the form of HKL index.
