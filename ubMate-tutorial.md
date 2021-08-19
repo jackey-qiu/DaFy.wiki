@@ -65,7 +65,8 @@ Pick a cif file (*.str files will not work here) for a structure, specify the te
 **Acknowlegement**: The underlying api functions for this widget is solely based on the contribution by Tom Trainor in his open-source pyxrs package ([pyxrs](https://github.com/ttrainor/pyxrs)). Many thanks to Tom.
 ### Diffractometer
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ubmate/diffractometer.PNG)
-This widget is only for demonstrating the 4S+2D six-circle diffractometer geometry, used in You engine implimented in diffcalc. You are encouraged to read this papaer by You ([You_1999](https://onlinelibrary.wiley.com/iucr/doi/10.1107/S0021889899001223)).
+
+This widget is here for the demonstration of 4S+2D six-circle diffractometer geometry, used in You engine implimented in diffcalc. You are encouraged to read this papaer by You ([You_1999](https://onlinelibrary.wiley.com/iucr/doi/10.1107/S0021889899001223)).
 
 
 
