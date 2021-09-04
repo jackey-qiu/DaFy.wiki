@@ -1,10 +1,8 @@
 # DaFy Tutorials
 ## 1. ubmate Tutorial
-## [**ubmate**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial)
-* ### [**How to run ubMate app?**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#how-to-run-the-gui-app)
-* ### [**Purposes of ubMate**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#what-is-the-purpose-of-developing-ubmate-app)
-* ### [**Operation guide**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#operation-guide-for-each-tab-widget-in-the-controal-panel)
-* #### [configuration](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#config)
+* ## [**How to run ubMate app?**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#how-to-run-the-gui-app)
+* ## [**Purposes of ubMate**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#what-is-the-purpose-of-developing-ubmate-app)
+* ## [**Operation guide**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#operation-guide-for-each-tab-widget-in-the-controal-panel)
 ## 2. SuPerRod Tutorial
 * ### [**Motivation**](https://github.com/jackey-qiu/DaFy/wiki/Motivation)
 * ### [**Glimpse of SuPerRod**](https://github.com/jackey-qiu/DaFy/wiki/Glimpse-of-SuPerRod)
