@@ -1,6 +1,7 @@
 # DaFy Tutorials
 ## 1. ubmate Tutorial
 ## [**ubmate**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial)
+[How to run ubMate app?](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#how-to-run-the-gui-app)
 ## 2. SuPerRod Tutorial
 * ### [**Motivation**](https://github.com/jackey-qiu/DaFy/wiki/Motivation)
 * ### [**Glimpse of SuPerRod**](https://github.com/jackey-qiu/DaFy/wiki/Glimpse-of-SuPerRod)
