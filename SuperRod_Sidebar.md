@@ -3,6 +3,13 @@
 * ## [**How to run ubMate app?**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#how-to-run-the-gui-app)
 * ## [**Purposes of ubMate**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#what-is-the-purpose-of-developing-ubmate-app)
 * ## [**Operation guide**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#operation-guide-for-each-tab-widget-in-the-controal-panel)
+    * ### [**Configuration**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#config)
+    * ### [**Rod extraction**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#extractrod)
+    * ### [**Q calculator**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#qcalculator)
+    * ### [**Angle calculator**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#angcalculator)
+    * ### [**Surface unitcell**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#surfunitcell)
+    * ### [**Diffractometer**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#diffractometer)
+* ## [**Simulation viewer**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#simulated2dimage-viewer)
 ## 2. SuPerRod Tutorial
 * ### [**Motivation**](https://github.com/jackey-qiu/DaFy/wiki/Motivation)
 * ### [**Glimpse of SuPerRod**](https://github.com/jackey-qiu/DaFy/wiki/Glimpse-of-SuPerRod)
