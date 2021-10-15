@@ -30,5 +30,6 @@ This maybe an incomplete list of dependent Python packages. If some required pac
 
 ## Layout of CTR GUI
 
-To launch the software, open a terminal and cd to the right folder (DaFy/projects/ctr), and then run `python CTR_bkg_GUI.py`. The main GUI like below will pop up after a few seconds.
+To launch the software, open a terminal and cd to the right folder (DaFy/projects/ctr), and then run `python CTR_bkg_GUI.py`. In a few seconds, the main GUI will pop up like below:
+
 ![main_gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/main_frame.png)
