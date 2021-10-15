@@ -1,7 +1,7 @@
 ### What is DaFy?
 **DaFy**, short for Data Analysis Factory, is a software package that contains a bunch of PyQt5 based GUI applications for processing synchrotron X-ray data.
 ### Short introduction of constituent APPs in DaFy
-At this stage, the detailed tutorial for operation of the software is only available for SuPerRod (check the links in the sidebar). The tutorial docs for the other APPs will be released in the future. 
+At this stage, the detailed tutorial for operation of the software is only available for ubMate and SuPerRod (check the links in the sidebar). The tutorial docs for the other APPs will be released in the future. 
 * **UB Mate**:APP to display the geometrical relationship between CTRs and Ewarld sphere in reciprocal space to gain pictorial view of conditions for collecting surface X-ray diffraction data. Check the tutorial wiki page from here [ubmate tutorial](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial)
 * **XRV**: APP to perform Bragg's peak fitting of 2-D detector frames. Changes of lattice parameter (strain change and film thickness) as a function of applied potential will be achieved. Applied in electrochemistry experiments.
 * **CTR**: APP to perform background subtraction of CTR data with preimplemented dataformats for data colleced at 13IDC beamline of APS, P23 beamline of DESY.
