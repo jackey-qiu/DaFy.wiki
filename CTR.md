@@ -14,5 +14,21 @@ Last but not least, the correction factors, including Lorence factor, area facto
 
 As shown above, the heart of this app, background subtraction processing, is a stand-alone class instance that process the image data passed over from Image_loader object. The Image_loader will produce a Python iterator object that will gradually consume the images in the raw files. The Image_loader not only grap a detector image each time, but also preprocess (clipping, removing dead points, reducing 2D data to 1D profile) the pixel image to be ready for background subtraction engine. In addition, the Image_loader also read the associated meta data for each data points, such as moter angles, primary beam intensity (I0), attenuation factor. After finishing with the background subtraction, the results (peak intensities, errors and other required meta data channels) will be appended to a temperatory data container (a normal Python dictionary). With a predefined saving frequency (every 5 mins by default), the data will be saved to excel file. In addition, you can export the data to a csv file that is compatible with SuPerRod software (a software contained in DaFy package for CTR model fitting). All these complicated processes are hidden from end-users, and the users only need to edit the config file properly to launch the softwware (see more details below).
 
+## Python enviroment and package dependency
+Python 3 (at least>3.5, 3.7 is the best) first.
+Required Python Site-packages:
+1. PyQt5: GUI package
+1. pyqtgraph: GUI package for graphing
+1. qdarkstyle: GUI decoration tool
+1. numpy
+1. matplotlib
+1. scipy
+1. pandas
+1. nexusformat(version lower than 0.5.0, buggy with higher version)
+
+This maybe an incomplete list of dependent Python packages. If some required package is missing, you should just install it as well. Please also note that I didn’t check the compatibility of these packages of different versions, but it should be safer to install the newest version to avoid compatibility issue. One combination that is working on win32 system may fail on Linux system. You need to try this out by yourself.
+
 ## Layout of CTR GUI
+
+To launch the software, open a terminal and cd to the right folder (DaFy/projects/ctr), and then run `python CTR_bkg_GUI.py`. The main GUI like below will pop up after a few seconds.
 ![main_gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/main_frame.png)
