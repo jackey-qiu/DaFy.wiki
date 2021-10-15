@@ -10,7 +10,7 @@ The CTR software also features user-friendly interface, which makes possible the
 Last but not least, the correction factors, including Lorence factor, area factor, Polarization factor and beam fluctuation factor, are taken into account to correct the background subtracted peak intensities. Once being finished, the data can be exported in a format that can be loaded directly by SuPerRod software. 
 
 ## Logic flow chart
-![logic map](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/logic_flow_chart.png)
+![logic map](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/logic_flow_chart_small.png)
 
 ## Layout of CTR GUI
 ![main_gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/main_frame.png)
