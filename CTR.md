@@ -37,4 +37,18 @@ To launch the software, open a terminal and cd to the right folder (DaFy/project
 The main GUI consists of three parts, including, from left to right, information tab widgets, viewer for displaying background subtraction results, and manipulation widgets for doing background subtraction. Each part will be detailed in the following sections.
 
 ## Information tab widgets
-There are four tab widgets in this part. The first one is the configuration tab widget, where you should edit first before you can launch the processing.
+There are four tab widgets in this part. The first one is the configuration tab widget, which you should edit first before you can launch the background subtraction processing. You may either load a saved config file or directly fill out the parameter tree. Note you should select the identifier of the data source first to load correctly the configuration file. At present, only three data source identifiers are available, i.e APS_13IDC, PETRA3_P23 and ESRF_ROBL. It will be explained below about how to develop plugin for working with a different data source identifier. 
+Most items in the parameter tree are self-explanary. Those that could make confusions are listed below. 
+1. scan_nos: a list of scan numbers for data anlaysis. e.g [100,111,112]
+1. data_keys: a list of channels to be saved in the temperary data container. peak_intensity channel is the background subtracted peak intensity with further corrections of different aforementioned factors.
+1. cen: a tuple giving the position of primary beam position on the 2D detector.
+1. clip_width: the width of the clipped region (horizontal and vertical directions) w.r.t cen in pixel unit.
+1. incidence_ang: here you need to specify the moter name for setting the incidence angle. It typically corresponds to a specific motor. It will be needed for calculating correction factors.
+1. det_ang_ver: motor name corresponding to the vertical detector angle.
+1. det_ang_hor: motor name corresponding to the horizontal detector angle. Both detector angles will be needed for correction factor calculation.
+1. frame_prefix: head/prefix of image files
+1. nexus_path: folder for the image files in nexus format.
+1. rod_scan:  bool to specify whther the scans are rod scan or energy scan.
+1. plot_x_channel: x channel for the profile (L for the rod scan, E for the energy scan).
+1. int_direct: integration direction, either in x or y direction.
+
