@@ -33,3 +33,8 @@ This maybe an incomplete list of dependent Python packages. If some required pac
 To launch the software, open a terminal and cd to the right folder (DaFy/projects/ctr), and then run `python CTR_bkg_GUI.py`. In a few seconds, the main GUI will pop up like below:
 
 ![main_gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/main_frame.png)
+
+The main GUI consists of three parts, including, from left to right, information tab widgets, viewer for displaying background subtraction results, and manipulation widgets for doing background subtraction. Each part will be detailed in the following sections.
+
+## Information tab widgets
+There are four tab widgets in this part. The first one is the configuration tab widget, where you should edit first before you can launch the processing.
