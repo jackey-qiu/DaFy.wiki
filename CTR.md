@@ -8,3 +8,6 @@ Although the background subtraction class could be made uniformly based on the p
 The CTR software also features user-friendly interface, which makes possible the fine tweak of background suctraction for each detector frame. From the GUI, you can manipulate the background subtraction with a lot of flexibility. ROIs (tracking peak and background) can be modified through changing the position and/or size by simply clicking and dragging the associated ROI. The polynomial order and other background subtraction parameters can be easily changed as well from the app GUI. Any small tweak made to the background subtraction will take effect immediately with no delay resulting in an all-the-time live view of the image and background subtraction profile. 
 
 Last but not least, the correction factors, including Lorence factor, area factor, Polarization factor and beam fluctuation factor, are taken into account to correct the background subtracted peak intensities. Once being finished, the data can be exported in a format that can be loaded directly by SuPerRod software. 
+
+## Layout of CTR GUI
+![main_gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/main_frame.png)
