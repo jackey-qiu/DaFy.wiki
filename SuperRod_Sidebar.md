@@ -10,7 +10,16 @@
     * ### [**Surface unitcell**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#surfunitcell)
     * ### [**Diffractometer**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#diffractometer)
 * ## [**Simulation viewer**](https://github.com/jackey-qiu/DaFy/wiki/ubMate-tutorial#simulated2dimage-viewer)
-## 2. SuPerRod Tutorial
+## 2. CTR bkg removal Tutorial
+* ## [**Purpose of this app**](https://github.com/jackey-qiu/DaFy/wiki/CTR#purpose-of-ctr-software)
+* ## [**Features**](https://github.com/jackey-qiu/DaFy/wiki/CTR#features-of-software-design)
+* ## [**Logic flow chart**](https://github.com/jackey-qiu/DaFy/wiki/CTR#logic-flow-chart)
+* ## [**Python enviroment**](https://github.com/jackey-qiu/DaFy/wiki/CTR#python-enviroment-and-package-dependency)
+* ## [**Main GUI layout**](https://github.com/jackey-qiu/DaFy/wiki/CTR#layout-of-ctr-gui)
+* ## [**Information tab widget**](https://github.com/jackey-qiu/DaFy/wiki/CTR#information-tab-widgets)
+* ## [**Viewer tab widget**](https://github.com/jackey-qiu/DaFy/wiki/CTR#viewer-tab-widget)
+* ## [**Manipulation widget**](https://github.com/jackey-qiu/DaFy/wiki/CTR#manipulation-widget)
+## 3. SuPerRod Tutorial
 * ### [**Motivation**](https://github.com/jackey-qiu/DaFy/wiki/Motivation)
 * ### [**Glimpse of SuPerRod**](https://github.com/jackey-qiu/DaFy/wiki/Glimpse-of-SuPerRod)
 * ### [**Benchmark features**](https://github.com/jackey-qiu/DaFy/wiki/Benchmark-features)
