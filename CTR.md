@@ -51,6 +51,8 @@ Most items in the parameter tree are self-explanatory. Some important ones are l
 1. rod_scan:  bool to specify whther the scans are rod scan or energy scan.
 1. plot_x_channel: x channel for the integrated profile (L for the rod scan, E for the energy scan). Free to set this if rod_scan is set to False.
 1. int_direct: integration direction, either in x or y direction.
+
 The diagram below give you more sense of the items mentioned above.
+
 ![img](https://github.com/jackey-qiu/DaFy/blob/master/Doc/ctr/detector_frame_layout.png)
 
