@@ -8,6 +8,7 @@ At this stage, the detailed tutorial for operation of the software is only avail
 * **SuPerRod**: APP to build/fit CTR model.
 * **DataViewer**: APP to generate high quality XRV/CTR figures.
 * **PXRD**: APP to process powder XRD data.
+
 To run each app, you can execute the associated main frame gui script, or launch the app from DaFy launch frame. Just cd to DaFy folder, where you should find the launching gui script 'DaFy_GUI.py'. Run this script: `python3 DaFy_GUI.py`. Then you should see a launching frame like below. Click any app (CTR, XRV, SuPerRod, Viewer, ubMate) to open it.
 
 ![dafy](https://github.com/jackey-qiu/DaFy/blob/master/Doc/DaFy_launcher.png)
