@@ -60,5 +60,19 @@ Now you can either load a saved config file (*.ini) or make edition to the param
 1. film_hkl_normal: The HKL vector defining the qz direction
 1. film_hkl_x: the HKL vector defining the qx direction (can be any vector not in parallel to qz, since you are considering q_parallel not qx or qy. The q_parallel will be the same with a same qz vector no matter where the qx point to.
 
+* **Reciprocal_Mapping**
+1. ub: 3by3 ub matrix, which is flattened as a list of 9 values, first three values --> first row, second three values --> second row, last three values --> third row 
+1. sdd: sample detector distance in mm
+1. e_kev: x ray beam energy in kev
+1. pixelsize: pixel size in mm
+1. boost_mapping: not used, set it to False
+
+* **Peak_Fit**
+1. pot_step_scan: not used, to be removed in future
+1. use_first_fit_for_pos: the peak fitting is performed in two sequential trials. In the first trial, we typically apply large cut width to locate the peak center. In second trial, we will use narrow cut to get more reliable FWHM value for calculating grain size. By default, we set this par to True, meaning that we will get the peak center data based on the peak fit results in the first trial where we apply larger cut width. You can of cause set this to False if you think there is a good reason for doing that.
+1. fit_bounds: define the boundary for each fit parameters in Pvoigt function. No need to change it. It will be updated automatically for different cases.
+1. fit_p0 and fit_p0_2: the initial fit parameter values used in the aforementioned first and second trial peak fitting. You may need to change the first two values, i.e the peak center value and the FWHM value. Usually, it works fine to take the default values.
+1. cut_offset: Here you define the cut width in both horizontal and vertical directions for two trial. eg {'hor': [60, 30], 'ver': [60, 30]}. The first cut width is larger than the second one.
+1. data_range_offset: Here you define the line profile for peak fitting. The length of line profile will be twice that value. You need to set a larger value for a broader peak. Just try it.
 
 
