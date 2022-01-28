@@ -42,4 +42,23 @@ cd to the xrv folder (DaFy/projects/xrv) in a terminal, and run `python3 XRV_GUI
 ![main gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/xrv/main_gui.png)
 
 ## Load a config file or edit the parameter tree
-Now you can either load a saved config file (*.ini) or make edition to the parameter tree and save as ...
+Now you can either load a saved config file (*.ini) or make edition to the parameter tree and save as a specified config file (*.ini).
+### Explanation of some parameters
+* **Global parameters**
+1. beamline: name of beamline, for identification purpose
+1. beamtime_id: id for the processed datasets, for identification purpose
+1. scan_nos: a list of scans to be processed, eg [100,101,102]. Dont forget to use []
+1. phs : a list of solution pHs for each scans
+1. data_keys: names of each save data column, just leave it as default values
+1. cen: pixel coordinates [which row, which column] for primary beam position on the detector image. Note the coordinates should change accordingly if you have apply matrix pretreatment (transpose or flip). For example, you found the prim beam position at [200, 900] for the raw image, then the cen will be [900, 516 - 200] = [900, 316] assuming the pretreatment of both transpose and horizontally flipping. This could be very confusing. Just remember, the cen is the cen after all matrix transformation performed to the raw image.
+1. clip_width: the dimension for image clipping in horizonzal and vertical directions. eg {'hor': 100, 'ver': 200}, the real width is actually twice that value. In this case, the width will be 200 pixels in horizonzal direction and 400 pixels in vertical direction.
+1. dim_detector: the dimension of 2d image detector. [how many rows, how many columns]
+* **Data_Storage (not used, can be ignored)**
+* **Film_Lattice**
+1. film_material_cif: cif file name of the studied material (cif file should be placed in DaFy/util/cif)
+1. film_hkl_bragg_peak: The HKL index of the Bragg peak you are looking into. eg, [[-1, 1, 3]]
+1. film_hkl_normal: The HKL vector defining the qz direction
+1. film_hkl_x: the HKL vector defining the qx direction (can be any vector not in parallel to qz, since you are considering q_parallel not qx or qy. The q_parallel will be the same with a same qz vector no matter where the qx point to.
+
+
+
