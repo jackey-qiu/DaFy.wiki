@@ -33,3 +33,13 @@ The background subtraction algorithm is based on polynormial fit subroutine, whi
 
 ## peak fitting
 Fit the Pvoigt function (sum of Gaussian and Lorentz function) against the line profile obtained by cutting through the peak center with a finite cut width. The obtained peak center coordinates (q_z and q_parallel) will be used to compared with the associated ideal values to deduce the strain values. The fitted FWHM value is related to grain size in the equation of 0.2*pi / FWHM.
+
+# Operation guide
+
+## How to run the app?
+cd to the xrv folder (DaFy/projects/xrv) in a terminal, and run `python3 XRV_GUI.py`. You will see the main GUI frame pop up as below (but a clean version without showing any processed data points),
+
+![main gui](https://github.com/jackey-qiu/DaFy/blob/master/Doc/xrv/main_gui.png)
+
+## Load a config file or edit the parameter tree
+Now you can either load a saved config file (*.ini) or make edition to the parameter tree and save as ...
