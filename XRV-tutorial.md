@@ -104,3 +104,8 @@ Once you finsh with the edition of parameter tree, you can hit the launch button
 The image viewer looks like below
 
 ![image viewer](https://github.com/jackey-qiu/DaFy/blob/master/Doc/xrv/data_viewer_panel.png)
+
+## Control panel
+On the right of the main gui is the control panel, where you can manipulate the data analysis as you wish. The control panel looks like below.
+
+![control panel](https://github.com/jackey-qiu/DaFy/blob/master/Doc/xrv/right_panel.png)
