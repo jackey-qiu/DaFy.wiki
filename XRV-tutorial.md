@@ -5,7 +5,7 @@ XRV app was developped to extract structural parameters (coherent grain size and
 Python 3 (at least>3.5, 3.7 is the best).
 Required Python Site-packages:
 1. PyQt5: GUI package
-1. pyqtgraph: GUI package for graphing
+1. pyqtgraph (version = 0.11.1): GUI package for graphing
 1. qdarkstyle: GUI decoration tool
 1. numpy
 1. matplotlib
