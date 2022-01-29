@@ -29,7 +29,7 @@ As shown in the above flowchart, the data reduction consist of pretreatment of r
 Transform the raw image based on pixel unit in an angular space to one based on q unit in a reciprocal space. After q mapping, the obtained image is a new two-dimension image with the column direction corresponding to the q_z direction and the row direction corresponding to the q_parallel direction. In other words, the q is projected into two directions, i.e. q_z and q_parallel. To achieve q mapping, you need to provide the cif file with lattice parameters for the studied material, the hkl vector along the q_z direction, q_x direction (any one as long as non-parallel to q_z), beam energy, sample-detector distance, ub matrix, and all motor angles.
 
 ## background subtraction
-The background subtraction algorithm is based on polynormial fit subroutine, which was adapted by Vincent throught defining different non-quadratic cost functions. The details for Vincent algorithm is described in [this paper](https://linkinghub.elsevier.com/retrieve/pii/S0169743904002412). 
+The background subtraction algorithm is based on the traditional polynormial fit subroutine. The underlying api function is from numpy: `np.poly1d(np.polyfit(n, y, ord_cus))`, where `n` is the x values, `y` is the data values and `ord_cus` is he polynormial order.
 
 ## peak fitting
 Fit the Pvoigt function (sum of Gaussian and Lorentz function) against the line profile obtained by cutting through the peak center with a finite cut width. The obtained peak center coordinates (q_z and q_parallel) will be used to compared with the associated ideal values to deduce the strain values. The fitted FWHM value is related to grain size in the equation of 0.2*pi / FWHM.
@@ -56,7 +56,7 @@ Now you can either load a saved config file (*.ini) or make edition to the param
 * **Data_Storage (not used, can be ignored)**
 * **Film_Lattice**
 1. film_material_cif: cif file name of the studied material (cif file should be placed in DaFy/util/cif)
-1. film_hkl_bragg_peak: The HKL index of the Bragg peak you are looking into. eg, [[-1, 1, 3]]
+1. film_hkl_bragg_peak: The HKL index of the Bragg peak you are looking into. eg, `[[-1, 1, 3]]`
 1. film_hkl_normal: The HKL vector defining the qz direction
 1. film_hkl_x: the HKL vector defining the qx direction (can be any vector not in parallel to qz, since you are considering q_parallel not qx or qy. The q_parallel will be the same with a same qz vector no matter where the qx point to.
 
@@ -95,6 +95,6 @@ Now you can either load a saved config file (*.ini) or make edition to the param
 1. line_strike_width: define the width of the line_strike_segments defined above. It is a list of integer values. The length must match the lenght of line_strike_segment. And here the unit of width is in pixel unit. 
 
 * **Background_Subtraction**
-
+The row_width and column_width will be updated automatically from roi size and roi position (refer to next section for the details). You don't need to touch any parameters here except for peak_width, which define the width of the fitted peak. Depending on how broadened the studied peak is, you need to adjust this value accordingly. Note the polynormial fit subroutine will use data points not in the peak area. If the peak_width is narrower than the real peak_width, then the fit will not cut the peak somewhere rather than sit as a baseline underneath the peak, which is a wrong fit. You should make this width larger to avoid that. But if the peak_width is larger than the data range, then there is not data points for the background fit. Be wise to choose the right peak_width. And also know that the real peak_width is twice the value you set here.
 
 
