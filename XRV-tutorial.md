@@ -73,6 +73,28 @@ Now you can either load a saved config file (*.ini) or make edition to the param
 1. fit_bounds: define the boundary for each fit parameters in Pvoigt function. No need to change it. It will be updated automatically for different cases.
 1. fit_p0 and fit_p0_2: the initial fit parameter values used in the aforementioned first and second trial peak fitting. You may need to change the first two values, i.e the peak center value and the FWHM value. Usually, it works fine to take the default values.
 1. cut_offset: Here you define the cut width in both horizontal and vertical directions for two trial. eg {'hor': [60, 30], 'ver': [60, 30]}. The first cut width is larger than the second one.
-1. data_range_offset: Here you define the line profile for peak fitting. The length of line profile will be twice that value. You need to set a larger value for a broader peak. Just try it.
+1. data_range_offset: Here you define the length of the line profile for peak fitting. The length of line profile will be twice that value. You need to set a larger value for a broader peak. Just try it.
+* **Image_Loader**
+1. check_abnormality: bool, always be set to True internally. Therefore, the change made here will not take effect. If adjacent data points have structural values too far away (10 pixels away), then it is considered as abnormal case where the error will be output in terminal. The data values will be masked out.
+1. transpose: Do you want to tranpose the raw image in the image pretreatment step
+1. flip: Do you want to further flip the image horizontally in the image pretreatment step
+1. left_offset/right_offset: legacy, not used anymore
+1. frame_prefix: the common heading of all image files
+1. nexus_path: the full path to the folder storing all image files
+1. constant_motors: dictionary storing all motor angles not being saved in the data file. The motor angles saved in the data file will overwrite the motor angles specified in here. 
+* **Visulization**(to be removed, ignore this)
+* **Mask**
+1. threshold: the threshold value (based on original pixel intensity without normalization with i0) to be used for masking.
+1. compare_method: Method for doing masking. It should always be larger. That means any pixel values larger than the threshold value will be masked out by resetting the value to 0. It is a way to remove dead pixels, which usually show very unrealistic high intensity values.
+1. remove_columns: a list of column index to be removed further from the clipped image (note here we remove not mask cols, so only makes sense to remove edge cols). Not needed anymore, since you need to clip the image any way.
+1. remove_rows: a list of row index to be removed further from the clipped image (note here we remove not mask rows, so only makes sense to remove edge rows). Not needed anymore, since you need to clip the image any way.
+1. remove_pix: a list of coordinates (list of two item, row-major) for pixels to be set to 0 intensity
+1. remove_q_par: a list of q_par ranges to be masked out. Each list item is a list of two items corresponding to the start and end of specified q_par range.eg. [[1.2,1.21]]. You can use this to remove detector 'gap area' between adjacent chip elements if the Bragg peak cover the 'gap area'. 
+1. remove_q_ver: same as above but in vertical direction
+1. line_strike_segments: if the strike area you want to mask out is neither at vertical nor at horizonzal direction, but a clique line. Then you can specify the q coordinates of two end points here. The line_strike_segments is a list of different dictionary item, and each dictionary item holds two key-value pairs with 'p1' and 'p2' as the key name, and the values being the the associated q coordinates ([q_parallel, q_ver]).Each strike segment corresponds to one dictionary item. eg. [{'p1': [2.16, 1.35], 'p2': [2.18, 1.38]}] contains one strike segment. The width of the strike will be specified in line_strike_width (see next par below).
+1. line_strike_width: define the width of the line_strike_segments defined above. It is a list of integer values. The length must match the lenght of line_strike_segment. And here the unit of width is in pixel unit. 
+
+* **Background_Subtraction**
+
 
 
