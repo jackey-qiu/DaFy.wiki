@@ -99,3 +99,8 @@ The row_width and column_width will be updated automatically from roi size and r
 
 ## launch the run
 Once you finsh with the edition of parameter tree, you can hit the launch button to start the analysis loop. But before doing that, you need to decide how do you want to do the peak fitting, and whether or not you want to apply an extra Gaussian filter to the raw image. There are two ways for peak fitting, one is based on pixel image the other one is based on q image. The first case, the q mapping was not performed on the image, but by doing peak fitting we get the peak center in pixel coordiantes and FWHM in pixel unit. This values will be used to recalculate the associated q_parallel and q_vertical at the peak center, and also the FWHM in q unit. The results based on these two modes should be very close to each other. If you want to apply Gaussian filter to the image, just give the sigma value (>0) for the filter (sigma = 0 means no filter).
+
+## Image viewer information panel
+The image viewer looks like below
+
+![image viewer](https://github.com/jackey-qiu/DaFy/blob/master/Doc/xrv/data_viewer_panel.png)
