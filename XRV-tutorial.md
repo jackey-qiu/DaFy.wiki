@@ -75,7 +75,7 @@ Now you can either load a saved config file (*.ini) or make edition to the param
 1. cut_offset: Here you define the cut width in both horizontal and vertical directions for two trial. eg {'hor': [60, 30], 'ver': [60, 30]}. The first cut width is larger than the second one.
 1. data_range_offset: Here you define the length of the line profile for peak fitting. The length of line profile will be twice that value. You need to set a larger value for a broader peak. Just try it.
 * **Image_Loader**
-1. check_abnormality: bool, always be set to True internally. Therefore, the change made here will not take effect. If adjacent data points have structural values too far away (10 pixels away), then it is considered as abnormal case where the error will be output in terminal. The data values will be masked out.
+1. check_abnormality: bool, always be set to True internally. Therefore, the change made here will not take effect. If adjacent data points have resolved peak center too far away (10 pixels away), then it is considered as abnormal case where the error will be output in terminal. The data values will be masked out.
 1. transpose: Do you want to tranpose the raw image in the image pretreatment step
 1. flip: Do you want to further flip the image horizontally in the image pretreatment step
 1. left_offset/right_offset: legacy, not used anymore
