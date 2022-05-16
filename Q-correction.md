@@ -8,7 +8,8 @@ In summary, the arm-zero correction is needed but the equation shown in the firs
 
 It becomes a rather long answer but I hope it helps. A bottom line is that one needs two parameters, scale and zero-offset, to align all Bragg peaks correctly for CTR analysis." **Sang Soo Lee**
 
-The q correction algorithm is based on Sang Soo's reply. The procedure to do q correction in SuPerRod is as follows
+## Q correction procedure
+The q correction algorithm is based on Sang Soo's reply. Q correction should be done before you start fitting the model.The procedure to do q correction in SuPerRod is as follows
 
 1. expand qcorrection panel --> click the QCorrection button (on the top right of main GUI)
 2. select the rod for which you want to do qcorrection from the 'Data set' comboBox. Fill the R_tth(mm), which is the distance in mm from the rotation center (also called pivot point) of diffractometer to the primary beam position on detector _when all motor angels are zero_.
