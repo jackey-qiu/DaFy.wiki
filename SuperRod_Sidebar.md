@@ -27,6 +27,7 @@
 * ### [**Operation guide**](https://github.com/jackey-qiu/DaFy/wiki/Operation-guide)
 * ### [Logic flow map of SuPerRod](https://github.com/jackey-qiu/DaFy/wiki/Logic-flow-map)
 * ### [**CTR conceptual model**](https://github.com/jackey-qiu/DaFy/wiki/Conceptual-CTR-model)
+* ### [**Q correction procedure**](https://github.com/jackey-qiu/DaFy/wiki/Q-correction)
 * ### [**Set up model from scratch**](https://github.com/jackey-qiu/DaFy/wiki/Setup-a-model-from-scratch)
    * ### [**Model script generator**](https://github.com/jackey-qiu/DaFy/wiki/Model-script-generator)
    * ### [API functions for CTR](https://github.com/jackey-qiu/DaFy/wiki/Important-API-functions-for-CTR-modeling)
