@@ -1,13 +1,19 @@
-# XRV data viewer tutorial
-
 ## Purpose of viewer
+The viewer was developped to display the XRV data, processed using XRV software. One can fully customize the way to plot the data with ax format being set up as wish. It also allows to calculate the pseudocapacitative charge and explore the structural change (strain and grain size) and the correlation between structural parameters within a specified potential range.
 
 ## How to start the viewer?
+cd to DaFy/projects/viewer, then run the app by >>>python Data_Viewer_XRV_GUI.py
+After a while, you should see a main window frame pop up.
 
 ## Operation guide
+
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/basic_setup_tab.JPG)
+
 1. Load data file: click the first icon in the toolbar, navigate the data file to be loaded. The file is an xlsx file generated from XRV software (read the wiki page for that software) 
 
 2. Once the data is successfully loaded, you should be able to see the descriptive info of the loaded data from the "More setup" tab panel (read the textfield of 'Overview of contents in the loaded datafile').
+
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/more_setup_tab.JPG)
 
 3. Now click the 'Basic setup' tab. Provide the plot channels (one channel for x, multiple y channels). You can click the predefined channel combine tag 'Time scan' to quickly switch to using channels for plotting time scan (corresponding to potential step measurements). You can customize the channel as you wish, as long as the channel names are correctly typed. Note some columns in the datafile may contain metadata, which is not supposed to be plotted (like metadata for fitting, pcov_ip). All available channels can be found in the descriptive info mentioned in step 2.
 
@@ -22,6 +28,8 @@
 8. Set the reference potentials for ZERO value of either strain or grain size (to have this work you must also check the max2zero in the plot_type container.  Two potential values (vs RHE) should be given in the associated lineEdit field (comma seperated).
 
 9. Set up parameters for Structural change for plotting bar chart and correlation profiles (widget group titled 'Structural change rate plot setups'). Specify the cycle index (0 first cycle, -1 the last cycle) and the scan direction (positive sweep or negative sweep direction). You also need to give the potential range for the calculation. For this you can give only one range (in this formt E_start-E_end, eg. 1-1.5 without space) to be applied for all scans, or you can give different range for different scans. In this case, the number of the the potential rang must match the total number of selected scans, and the potential range flag must be comma speperated (e.g. 1-1.5,1-1.4 without space, meaning use 1-1.5 for the first scan and 1-1.4 for the second scan). Then give the colors for each scan to be used in plotting the bar chart. The color flags should be comma sperated. If only one color flag is given, all bar will be in the same color. You can show the seperator in the master figure by checking the 'plot_pot-seperator-on_profiles'.
+
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/ax_format_setup.JPG)
 
 10. Now click the 'ax format setup' tab, where you can specify the formatting for ax in the master figure and bar charts. You will only need to change the tick_locs (location of major ticks), padding value. Double check the func is corretly set. If the channel belong to y, func name should be set_ylim, for x channel, the func_name is set_xlim. You can format the tick label string by setting the fmt_str. At the begging, you have no idea about the boundary. You can switch off the setting by checking off the 'use' checkBox. This way, you will use the default format setting to plot the figures. Afterwards, you can set up the parameter based on what you see by using the default setting. Don't forget to check the 'use' checkbox again.
 
@@ -38,5 +46,9 @@
 16. You can specify how you want to title each column in the master figure. Either based on pH, scan_number, without using title or using customized labels (fill in the lineEdit field with customized labels seperated by comma).  
 
 17. Once you are here. You can plot the master figure by clicking the profile-like icon and then plot the bar chart by clicking the barchart-like icon in the toolbar.
+
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/master_fig_panel.JPG)
+
+![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/bar_chart.JPG)
 
 18. You can save these settings together with cv and data file into a single zip file to be loaded next time. Simply click the saveConfig icon in the tool bar. Next time, to load these back, just click the LoadConfig icon and locate the saved zip file and then you should see the master figure being displayed. The save zip file can be sent around and be used on a different computer without having to set up the file structure for cv files and data file.
