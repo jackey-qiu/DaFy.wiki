@@ -36,3 +36,7 @@
 15. The External Slope info file settings are legacy setting to be removed in future.
 
 16. You can specify how you want to title each column in the master figure. Either based on pH, scan_number, without using title or using customized labels (fill in the lineEdit field with customized labels seperated by comma).  
+
+17. Once you are here. You can plot the master figure by clicking the profile-like icon and then plot the bar chart by clicking the barchart-like icon in the toolbar.
+
+18. You can save these settings together with cv and data file into a single zip file to be loaded next time. Simply click the saveConfig icon in the tool bar. Next time, to load these back, just click the LoadConfig icon and locate the saved zip file and then you should see the master figure being displayed. The save zip file can be sent around and be used on a different computer without having to set up the file structure for cv files and data file.
