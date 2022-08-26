@@ -78,6 +78,10 @@ After a while, you should see a main window frame pop up.
 
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/bar_chart.JPG)
 
+22. You can go to CVView tab and populate partial XRV settings (cv settings) to the config editor. Here you have only cv data files without any X-ray structural parameters to work on. This tab is used to analyze cv files, which can be from normal CV measurments without beamtime experiment. The settings are selfexplanary, I will not explain anything in detail here. 
+
+23. To play with the app. There are a few zip files available in the repository (DaFy/examples/viewer_examples). You can load in these zip files. Note those files heading with 'xrv' are supposed to be XRV files, which should be loaded in the main window frame (the second icon in the tool bar). Those files heading with a 'cv' are supposed to be cv setting zip file, which should be loaded in the 'CV setup' tag.
+
 ### Save and load config files
 
 22. You can save these settings together with cv and data file into a single zip file to be loaded next time. Simply click the saveConfig icon in the tool bar. Next time, to load these back, just click the LoadConfig icon and locate the saved zip file and then you should see the master figure being displayed. The save zip file can be sent around and be used on a different computer without having to set up the file structure for cv files and data file.
