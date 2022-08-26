@@ -61,10 +61,12 @@ After a while, you should see a main window frame pop up.
 
 17. Once you are here. You can plot the master figure by clicking the profile-like icon and then plot the bar chart by clicking the barchart-like icon in the toolbar.
 
-### Save and load config files
-
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/master_fig_panel.JPG)
 
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/bar_chart.JPG)
 
+### Save and load config files
+
 18. You can save these settings together with cv and data file into a single zip file to be loaded next time. Simply click the saveConfig icon in the tool bar. Next time, to load these back, just click the LoadConfig icon and locate the saved zip file and then you should see the master figure being displayed. The save zip file can be sent around and be used on a different computer without having to set up the file structure for cv files and data file.
+
+19. 
