@@ -72,7 +72,7 @@ After a while, you should see a main window frame pop up.
 
 ### Generate plots
 
-21. Once you are here. You can plot the master figure by clicking the profile-like icon and then plot the bar chart by clicking the barchart-like icon in the toolbar.
+21. Once you are here. You can plot the master figure by clicking the profile-like icon and then plot the bar chart by clicking the barchart-like icon in the toolbar. In the DataView tab you will see the master figure, and in the BarChartView you should see the bar chart along with the plots for the correlation pairs. And all the structural parameter values will be illustrated in the DataSummary tab. Read the table notes to learn the meaning for each column. This big table can be copy and paste to an xsxl file.
 
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/master_fig_panel.JPG)
 
