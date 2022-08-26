@@ -61,18 +61,18 @@ After a while, you should see a main window frame pop up.
 
 17. Go to BarChartView tab, where you should specify the correlation pairs to display along with the bar chart. You first select the x channel in the 'link group' comboBox (left), and then the y channel from the comboBox on right. Then click add button to generate one pair. Repeat this step to generate more pairs. Note that you can at most generate 4 pairs in total. Each pair will be populated in the pair comboBox, where you can select and remove one pair by clicking the 'remove one' button (clicking 'remove all' button will remove all saved pairs). If you select an input channel (either as x or y channel), you should also provide the input values in square bracket (e.g. [1,2,3,4,5,6,7]). Note the lenght of the input values must match the total number of selected scans. The 'input name' lineEdit field is to hold the input channel axis label (e.g sequence number, temperature). 
 
-Then you should specify the current for extracting the OER potential (OER_j@E(RHE/V)) and the potential for extracting OER current (OER_E@j(mA/cm2). 'hspace+wspace' (e.g. [0.55, 0.8]) is used to set the spacing of correlation pair panels. First value is the vertical spacing between correlation pair plot, while the second value is the horizontal spacing between the correlation plot column and the bar chart column.
+18. Then you should specify the current for extracting the OER potential (OER_j@E(RHE/V)) and the potential for extracting OER current (OER_E@j(mA/cm2). 'hspace+wspace' (e.g. [0.55, 0.8]) is used to set the spacing of correlation pair panels. First value is the vertical spacing between correlation pair plot, while the second value is the horizontal spacing between the correlation plot column and the bar chart column.
 
-If you need plot the linear trend line in any panel. Just check on the associated panel. The 'within' lineEdit allow you to pick some points for linear regression fit. There are three possible settings you can choose from. 
+19. If you need plot the linear trend line in any panel. Just check on the associated panel. The 'within' lineEdit allow you to pick some points for linear regression fit. There are three possible settings you can choose from. 
 [*]: You will use all data points for linear fit.
 -[1,2]: You will remove second the the third points from the linear fit.
 +[0,1,2,3,4,5]: You only use the first six data points for the linear fit.
 
-You can show the sequence number by checking 'show marker' checkBox.
+20. You can show the sequence number by checking 'show marker' checkBox.
 
 ### Generate plots
 
-17. Once you are here. You can plot the master figure by clicking the profile-like icon and then plot the bar chart by clicking the barchart-like icon in the toolbar.
+21. Once you are here. You can plot the master figure by clicking the profile-like icon and then plot the bar chart by clicking the barchart-like icon in the toolbar.
 
 ![](https://github.com/jackey-qiu/DaFy/blob/master/Doc/viewer/master_fig_panel.JPG)
 
@@ -80,4 +80,4 @@ You can show the sequence number by checking 'show marker' checkBox.
 
 ### Save and load config files
 
-18. You can save these settings together with cv and data file into a single zip file to be loaded next time. Simply click the saveConfig icon in the tool bar. Next time, to load these back, just click the LoadConfig icon and locate the saved zip file and then you should see the master figure being displayed. The save zip file can be sent around and be used on a different computer without having to set up the file structure for cv files and data file.
+22. You can save these settings together with cv and data file into a single zip file to be loaded next time. Simply click the saveConfig icon in the tool bar. Next time, to load these back, just click the LoadConfig icon and locate the saved zip file and then you should see the master figure being displayed. The save zip file can be sent around and be used on a different computer without having to set up the file structure for cv files and data file.
