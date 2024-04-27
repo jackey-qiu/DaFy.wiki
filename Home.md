@@ -1,4 +1,4 @@
-###NOTE
+### NOTE
 The architecture of DaFy project has been completely redesigned and optimized in pydafy repo, which can be found here [pydafy](https://github.com/jackey-qiu/pydafy.git). The wiki contents of each app shipped with DaFy displayed here are still relavant. In a word, please read wiki here to get the tutorial of each app, but install pydafy from the link above to get a better version of DaFy. 
 ### What is DaFy?
 **DaFy**, short for Data Analysis Factory, is a software package that contains a bunch of PyQt5 based GUI applications for processing synchrotron X-ray data.
